@@ -59,6 +59,69 @@
           "added": "2026-11-26"
         },
         {
+          "name": "align-horizontal-justify-center",
+          "keywords": [
+            "auto layout",
+            "flexbox",
+            "row packing",
+            "justify content",
+            "horizontal layout",
+            "pack row center",
+            "flex center",
+            "layout toolbar",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
+          "name": "align-horizontal-justify-end",
+          "keywords": [
+            "auto layout",
+            "flexbox",
+            "row packing",
+            "justify content",
+            "horizontal layout",
+            "pack row end",
+            "flex end",
+            "layout toolbar",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
+          "name": "align-horizontal-justify-start",
+          "keywords": [
+            "auto layout",
+            "flexbox",
+            "row packing",
+            "justify content",
+            "horizontal layout",
+            "pack row start",
+            "flex start",
+            "layout toolbar",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "align-horizontal-space-between",
           "keywords": [
             "space between",
@@ -287,6 +350,48 @@
             "duotone"
           ],
           "added": "2026-11-26"
+        },
+        {
+          "name": "border-inside-horizontal",
+          "keywords": [
+            "spreadsheet",
+            "table borders",
+            "cell formatting",
+            "row divider",
+            "between rows",
+            "horizontal gridlines",
+            "inner rule",
+            "separate rows",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
+          "name": "border-inside-vertical",
+          "keywords": [
+            "spreadsheet",
+            "table borders",
+            "cell formatting",
+            "column divider",
+            "between columns",
+            "vertical gridlines",
+            "inner rule",
+            "separate columns",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "border-left",
@@ -2648,6 +2753,66 @@
           "added": "2026-11-26"
         },
         {
+          "name": "line-start-circle",
+          "keywords": [
+            "circle endpoint",
+            "dot marker",
+            "line start",
+            "round connector end",
+            "stroke marker",
+            "diagram connector",
+            "left terminal",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
+          "name": "line-start-diamond",
+          "keywords": [
+            "diamond endpoint",
+            "rhombus marker",
+            "line start",
+            "aggregation connector",
+            "composition relationship",
+            "diagram connector",
+            "left terminal",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
+          "name": "line-start-triangle",
+          "keywords": [
+            "triangle endpoint",
+            "triangular stroke marker",
+            "line start",
+            "inward triangle",
+            "closed line marker",
+            "diagram connector",
+            "left terminal",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "loader",
           "keywords": [
             "loading",
@@ -4881,6 +5046,27 @@
           "added": "2026-07-05"
         },
         {
+          "name": "vector-circle",
+          "keywords": [
+            "ellipse tool",
+            "editable ellipse",
+            "anchor points",
+            "edit nodes",
+            "bezier",
+            "vector drawing",
+            "path editor",
+            "shape tool",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "vector-corner",
           "keywords": [
             "corner point",
@@ -6644,6 +6830,26 @@
             "duotone"
           ],
           "added": "2026-07-29"
+        },
+        {
+          "name": "user-music",
+          "keywords": [
+            "person",
+            "artist profile",
+            "musician",
+            "performer",
+            "songwriter",
+            "singer",
+            "recording artist",
+            "music account"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "user-plus",
@@ -10350,6 +10556,25 @@
           "added": "2026-05-12"
         },
         {
+          "name": "inbox-check",
+          "keywords": [
+            "inbox zero",
+            "all caught up",
+            "mail",
+            "tray",
+            "queue complete",
+            "processed messages",
+            "clear inbox"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "inbox-dot",
           "keywords": [
             "unread",
@@ -10982,6 +11207,25 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "message-cog",
+          "keywords": [
+            "chat settings",
+            "conversation preferences",
+            "message notifications",
+            "configure chat",
+            "messaging options",
+            "comment settings",
+            "speech bubble"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "message-dashed",
@@ -12513,6 +12757,26 @@
           "added": "2026-07-05"
         },
         {
+          "name": "clapperboard-off",
+          "keywords": [
+            "filming disabled",
+            "production paused",
+            "no take",
+            "shoot unavailable",
+            "recording stopped",
+            "inactive slate",
+            "cinema status",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "cpu",
           "keywords": [
             "processor",
@@ -12748,6 +13012,26 @@
           "added": "2026-11-26"
         },
         {
+          "name": "eighth-note-plus",
+          "keywords": [
+            "media",
+            "add track",
+            "queue song",
+            "new playlist item",
+            "music library",
+            "add audio",
+            "musical note",
+            "insert quaver"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "eject",
           "keywords": [
             "remove disk",
@@ -12805,6 +13089,25 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "film-plus",
+          "keywords": [
+            "add video",
+            "insert footage",
+            "new film",
+            "add media",
+            "import clip",
+            "movie collection",
+            "filmstrip"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "gallery-horizontal",
@@ -13193,6 +13496,25 @@
             "duotone"
           ],
           "added": "2026-06-30"
+        },
+        {
+          "name": "laptop-off",
+          "keywords": [
+            "offline computer",
+            "device unavailable",
+            "notebook disabled",
+            "laptop disconnected",
+            "no computer",
+            "workstation offline",
+            "hardware status"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "low-bandwidth",
@@ -17705,6 +18027,26 @@
           "added": "2026-11-19"
         },
         {
+          "name": "briefcase-off",
+          "keywords": [
+            "out of office",
+            "work unavailable",
+            "business disabled",
+            "off duty",
+            "on leave",
+            "away from work",
+            "employment status",
+            "shop"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "calculator",
           "keywords": [
             "math",
@@ -20390,6 +20732,27 @@
           "added": "2026-11-19"
         },
         {
+          "name": "list-filter-plus",
+          "keywords": [
+            "add filter",
+            "filter condition",
+            "create criterion",
+            "query builder",
+            "refine results",
+            "include condition",
+            "narrow results",
+            "filter rule",
+            "chart"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "list-filter-x",
           "keywords": [
             "clear filter",
@@ -21251,6 +21614,26 @@
             "duotone"
           ],
           "added": "2026-11-26"
+        },
+        {
+          "name": "history-pause",
+          "keywords": [
+            "pause history",
+            "stop logging",
+            "activity recording",
+            "hold watch history",
+            "suspend tracking",
+            "audit trail",
+            "privacy control",
+            "time"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "history-x",
@@ -23719,6 +24102,26 @@
           "added": "2026-07-05"
         },
         {
+          "name": "list-pen",
+          "keywords": [
+            "edit list",
+            "rewrite items",
+            "modify entries",
+            "pencil",
+            "edit outline",
+            "revise list",
+            "text editor",
+            "amend items"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "list-pin",
           "keywords": [
             "pinned",
@@ -24685,6 +25088,26 @@
             "duotone"
           ],
           "added": "2026-11-25"
+        },
+        {
+          "name": "type-on-path",
+          "keywords": [
+            "text on curve",
+            "curved text",
+            "path text",
+            "typography",
+            "typesetting",
+            "vector lettering",
+            "text baseline",
+            "edit text"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "type-size",
@@ -25919,6 +26342,26 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "brain-off",
+          "keywords": [
+            "reasoning disabled",
+            "focus mode off",
+            "cognition",
+            "thinking suspended",
+            "no reasoning",
+            "mental rest",
+            "thinking controls",
+            "health"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "clipboard-heart",
@@ -28519,6 +28962,26 @@
           "added": "2026-07-02"
         },
         {
+          "name": "student",
+          "keywords": [
+            "education",
+            "learner profile",
+            "pupil",
+            "class roster",
+            "enrollment",
+            "campus account",
+            "graduate",
+            "college"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "teacher",
           "keywords": [
             "teach",
@@ -30065,6 +30528,44 @@
           "added": "2026-10-19"
         },
         {
+          "name": "diamond-minus",
+          "keywords": [
+            "shape",
+            "remove milestone",
+            "timeline",
+            "delete keyframe",
+            "drop checkpoint",
+            "rhombus",
+            "project planning"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
+          "name": "diamond-plus",
+          "keywords": [
+            "shape",
+            "add milestone",
+            "timeline",
+            "insert keyframe",
+            "new checkpoint",
+            "rhombus",
+            "project planning"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
+        },
+        {
           "name": "diamonds",
           "keywords": [
             "two diamonds",
@@ -31451,6 +31952,26 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "gamepad-directional",
+          "keywords": [
+            "gaming",
+            "d-pad",
+            "direction pad",
+            "four-way switch",
+            "digital input",
+            "thumb buttons",
+            "controller mapping",
+            "console navigation"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-29"
         },
         {
           "name": "ghost",
