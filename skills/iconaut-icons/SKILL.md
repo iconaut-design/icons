@@ -1,6 +1,6 @@
 ---
 name: iconaut-icons
-description: "Add UI icons to a web or React Native project with the free, MIT-licensed Iconaut set (1,706 icons in line, two-tone, duotone and fill, drawn natively at 16, 20 and 24px). Use whenever the task needs an icon in code: a button, nav item, menu, empty state, status badge, form field, toolbar or shadcn/ui component, or the user asks for an SVG icon, an icon import, or to replace lucide/heroicons with Iconaut. Uses the Iconaut MCP server to look icons up instead of guessing names."
+description: "Add UI icons to a web or React Native project with the free, MIT-licensed Iconaut set (1,714 icons in line, two-tone, duotone and fill, drawn natively at 16, 20 and 24px). Use whenever the task needs an icon in code: a button, nav item, menu, empty state, status badge, form field, toolbar or shadcn/ui component, or the user asks for an SVG icon, an icon import, or to replace lucide/heroicons with Iconaut. Uses the Iconaut MCP server to look icons up instead of guessing names."
 ---
 
 # Iconaut icons

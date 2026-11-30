@@ -1,6 +1,6 @@
 {
   "name": "iconaut-react",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Iconaut icons as React components — one shape per icon, four styles, a real drawing at every native size.",
   "license": "MIT",
   "type": "module",
@@ -14340,6 +14340,22 @@
       "types": "./icons/sun-moon-duotone.d.ts",
       "default": "./icons/sun-moon-duotone.js"
     },
+    "./sun-snow": {
+      "types": "./icons/sun-snow.d.ts",
+      "default": "./icons/sun-snow.js"
+    },
+    "./sun-snow-solid": {
+      "types": "./icons/sun-snow-solid.d.ts",
+      "default": "./icons/sun-snow-solid.js"
+    },
+    "./sun-snow-duo": {
+      "types": "./icons/sun-snow-duo.d.ts",
+      "default": "./icons/sun-snow-duo.js"
+    },
+    "./sun-snow-duotone": {
+      "types": "./icons/sun-snow-duotone.d.ts",
+      "default": "./icons/sun-snow-duotone.js"
+    },
     "./bar-chart": {
       "types": "./icons/bar-chart.d.ts",
       "default": "./icons/bar-chart.js"
@@ -18452,6 +18468,54 @@
       "types": "./icons/pilcrow-left-duotone.d.ts",
       "default": "./icons/pilcrow-left-duotone.js"
     },
+    "./text-height": {
+      "types": "./icons/text-height.d.ts",
+      "default": "./icons/text-height.js"
+    },
+    "./text-height-solid": {
+      "types": "./icons/text-height-solid.d.ts",
+      "default": "./icons/text-height-solid.js"
+    },
+    "./text-height-duo": {
+      "types": "./icons/text-height-duo.d.ts",
+      "default": "./icons/text-height-duo.js"
+    },
+    "./text-height-duotone": {
+      "types": "./icons/text-height-duotone.d.ts",
+      "default": "./icons/text-height-duotone.js"
+    },
+    "./text-width": {
+      "types": "./icons/text-width.d.ts",
+      "default": "./icons/text-width.js"
+    },
+    "./text-width-solid": {
+      "types": "./icons/text-width-solid.d.ts",
+      "default": "./icons/text-width-solid.js"
+    },
+    "./text-width-duo": {
+      "types": "./icons/text-width-duo.d.ts",
+      "default": "./icons/text-width-duo.js"
+    },
+    "./text-width-duotone": {
+      "types": "./icons/text-width-duotone.d.ts",
+      "default": "./icons/text-width-duotone.js"
+    },
+    "./columns-unbalanced": {
+      "types": "./icons/columns-unbalanced.d.ts",
+      "default": "./icons/columns-unbalanced.js"
+    },
+    "./columns-unbalanced-solid": {
+      "types": "./icons/columns-unbalanced-solid.d.ts",
+      "default": "./icons/columns-unbalanced-solid.js"
+    },
+    "./columns-unbalanced-duo": {
+      "types": "./icons/columns-unbalanced-duo.d.ts",
+      "default": "./icons/columns-unbalanced-duo.js"
+    },
+    "./columns-unbalanced-duotone": {
+      "types": "./icons/columns-unbalanced-duotone.d.ts",
+      "default": "./icons/columns-unbalanced-duotone.js"
+    },
     "./type-on-path": {
       "types": "./icons/type-on-path.d.ts",
       "default": "./icons/type-on-path.js"
@@ -18483,6 +18547,54 @@
     "./list-pen-duotone": {
       "types": "./icons/list-pen-duotone.d.ts",
       "default": "./icons/list-pen-duotone.js"
+    },
+    "./utility-trailer": {
+      "types": "./icons/utility-trailer.d.ts",
+      "default": "./icons/utility-trailer.js"
+    },
+    "./utility-trailer-solid": {
+      "types": "./icons/utility-trailer-solid.d.ts",
+      "default": "./icons/utility-trailer-solid.js"
+    },
+    "./utility-trailer-duo": {
+      "types": "./icons/utility-trailer-duo.d.ts",
+      "default": "./icons/utility-trailer-duo.js"
+    },
+    "./utility-trailer-duotone": {
+      "types": "./icons/utility-trailer-duotone.d.ts",
+      "default": "./icons/utility-trailer-duotone.js"
+    },
+    "./drawbar-trailer": {
+      "types": "./icons/drawbar-trailer.d.ts",
+      "default": "./icons/drawbar-trailer.js"
+    },
+    "./drawbar-trailer-solid": {
+      "types": "./icons/drawbar-trailer-solid.d.ts",
+      "default": "./icons/drawbar-trailer-solid.js"
+    },
+    "./drawbar-trailer-duo": {
+      "types": "./icons/drawbar-trailer-duo.d.ts",
+      "default": "./icons/drawbar-trailer-duo.js"
+    },
+    "./drawbar-trailer-duotone": {
+      "types": "./icons/drawbar-trailer-duotone.d.ts",
+      "default": "./icons/drawbar-trailer-duotone.js"
+    },
+    "./semi-trailer": {
+      "types": "./icons/semi-trailer.d.ts",
+      "default": "./icons/semi-trailer.js"
+    },
+    "./semi-trailer-solid": {
+      "types": "./icons/semi-trailer-solid.d.ts",
+      "default": "./icons/semi-trailer-solid.js"
+    },
+    "./semi-trailer-duo": {
+      "types": "./icons/semi-trailer-duo.d.ts",
+      "default": "./icons/semi-trailer-duo.js"
+    },
+    "./semi-trailer-duotone": {
+      "types": "./icons/semi-trailer-duotone.d.ts",
+      "default": "./icons/semi-trailer-duotone.js"
     },
     "./car": {
       "types": "./icons/car.d.ts",
@@ -24243,6 +24355,22 @@
     "./swimmer-duotone": {
       "types": "./icons/swimmer-duotone.d.ts",
       "default": "./icons/swimmer-duotone.js"
+    },
+    "./shuttlecock": {
+      "types": "./icons/shuttlecock.d.ts",
+      "default": "./icons/shuttlecock.js"
+    },
+    "./shuttlecock-solid": {
+      "types": "./icons/shuttlecock-solid.d.ts",
+      "default": "./icons/shuttlecock-solid.js"
+    },
+    "./shuttlecock-duo": {
+      "types": "./icons/shuttlecock-duo.d.ts",
+      "default": "./icons/shuttlecock-duo.js"
+    },
+    "./shuttlecock-duotone": {
+      "types": "./icons/shuttlecock-duotone.d.ts",
+      "default": "./icons/shuttlecock-duotone.js"
     },
     "./bed": {
       "types": "./icons/bed.d.ts",

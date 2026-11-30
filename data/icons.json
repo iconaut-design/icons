@@ -19602,6 +19602,27 @@
           "added": "2026-11-19"
         },
         {
+          "name": "sun-snow",
+          "keywords": [
+            "weather",
+            "mixed winter forecast",
+            "snowflake sun",
+            "sunny flurries",
+            "sunshine and snow",
+            "cold snap",
+            "frost",
+            "seasons",
+            "sunlit snowfall"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
+        },
+        {
           "name": "sunrise",
           "keywords": [
             "weather",
@@ -23422,6 +23443,26 @@
           "added": "2026-10-19"
         },
         {
+          "name": "columns-unbalanced",
+          "keywords": [
+            "text columns",
+            "sequential fill",
+            "typesetting",
+            "newspaper layout",
+            "column flow",
+            "uneven column heights",
+            "unbalanced columns",
+            "paragraph layout"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
+        },
+        {
           "name": "comma",
           "keywords": [
             "punctuation",
@@ -24949,6 +24990,26 @@
           "added": "2026-07-05"
         },
         {
+          "name": "text-height",
+          "keywords": [
+            "typography",
+            "vertical scale",
+            "stretch letters",
+            "glyph proportions",
+            "cap height",
+            "tall characters",
+            "font transform",
+            "compress vertically"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
+        },
+        {
           "name": "text-quote",
           "keywords": [
             "format",
@@ -25020,7 +25081,12 @@
             "separate",
             "side by side",
             "divider",
-            "paragraph split"
+            "paragraph split",
+            "columns-balanced",
+            "balanced columns",
+            "equal column heights",
+            "balance text columns",
+            "even text flow"
           ],
           "styles": [
             "line",
@@ -25029,6 +25095,26 @@
             "duotone"
           ],
           "added": "2026-10-12"
+        },
+        {
+          "name": "text-width",
+          "keywords": [
+            "typography",
+            "horizontal scale",
+            "condensed font",
+            "expand letters",
+            "character width",
+            "extended type",
+            "glyph proportions",
+            "stretch horizontally"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
         },
         {
           "name": "tilde",
@@ -25487,6 +25573,27 @@
           "added": "2026-07-05"
         },
         {
+          "name": "drawbar-trailer",
+          "keywords": [
+            "full trailer",
+            "wagon trailer",
+            "two axle",
+            "steering axle",
+            "hinged drawbar",
+            "towing",
+            "freight",
+            "road haulage",
+            "transport"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
+        },
+        {
           "name": "ferry",
           "keywords": [
             "boat",
@@ -25865,6 +25972,27 @@
           "added": "2026-07-05"
         },
         {
+          "name": "semi-trailer",
+          "keywords": [
+            "semitrailer",
+            "articulated lorry",
+            "box trailer",
+            "fifth wheel",
+            "landing gear",
+            "unhitched",
+            "freight",
+            "road haulage",
+            "transport"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
+        },
+        {
           "name": "ship",
           "keywords": [
             "boat",
@@ -26157,6 +26285,27 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "utility-trailer",
+          "keywords": [
+            "open trailer",
+            "tow behind",
+            "garden trailer",
+            "flatbed",
+            "single axle",
+            "loading ramp",
+            "tow hitch",
+            "hauling",
+            "transport"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
         },
         {
           "name": "van",
@@ -32551,6 +32700,26 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "shuttlecock",
+          "keywords": [
+            "badminton",
+            "birdie",
+            "shuttle",
+            "feather skirt",
+            "cork tip",
+            "racket sport",
+            "racquet game",
+            "court equipment"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-11-30"
         },
         {
           "name": "skateboard",
