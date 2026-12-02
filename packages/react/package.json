@@ -1,6 +1,6 @@
 {
   "name": "iconaut-react",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Iconaut icons as React components — one shape per icon, four styles, a real drawing at every native size.",
   "license": "MIT",
   "type": "module",
@@ -25587,6 +25587,134 @@
     "./spool-duotone": {
       "types": "./icons/spool-duotone.d.ts",
       "default": "./icons/spool-duotone.js"
+    },
+    "./outlet-type-a": {
+      "types": "./icons/outlet-type-a.d.ts",
+      "default": "./icons/outlet-type-a.js"
+    },
+    "./outlet-type-a-solid": {
+      "types": "./icons/outlet-type-a-solid.d.ts",
+      "default": "./icons/outlet-type-a-solid.js"
+    },
+    "./outlet-type-a-duo": {
+      "types": "./icons/outlet-type-a-duo.d.ts",
+      "default": "./icons/outlet-type-a-duo.js"
+    },
+    "./outlet-type-a-duotone": {
+      "types": "./icons/outlet-type-a-duotone.d.ts",
+      "default": "./icons/outlet-type-a-duotone.js"
+    },
+    "./outlet-type-c": {
+      "types": "./icons/outlet-type-c.d.ts",
+      "default": "./icons/outlet-type-c.js"
+    },
+    "./outlet-type-c-solid": {
+      "types": "./icons/outlet-type-c-solid.d.ts",
+      "default": "./icons/outlet-type-c-solid.js"
+    },
+    "./outlet-type-c-duo": {
+      "types": "./icons/outlet-type-c-duo.d.ts",
+      "default": "./icons/outlet-type-c-duo.js"
+    },
+    "./outlet-type-c-duotone": {
+      "types": "./icons/outlet-type-c-duotone.d.ts",
+      "default": "./icons/outlet-type-c-duotone.js"
+    },
+    "./outlet-type-f": {
+      "types": "./icons/outlet-type-f.d.ts",
+      "default": "./icons/outlet-type-f.js"
+    },
+    "./outlet-type-f-solid": {
+      "types": "./icons/outlet-type-f-solid.d.ts",
+      "default": "./icons/outlet-type-f-solid.js"
+    },
+    "./outlet-type-f-duo": {
+      "types": "./icons/outlet-type-f-duo.d.ts",
+      "default": "./icons/outlet-type-f-duo.js"
+    },
+    "./outlet-type-f-duotone": {
+      "types": "./icons/outlet-type-f-duotone.d.ts",
+      "default": "./icons/outlet-type-f-duotone.js"
+    },
+    "./outlet-type-g": {
+      "types": "./icons/outlet-type-g.d.ts",
+      "default": "./icons/outlet-type-g.js"
+    },
+    "./outlet-type-g-solid": {
+      "types": "./icons/outlet-type-g-solid.d.ts",
+      "default": "./icons/outlet-type-g-solid.js"
+    },
+    "./outlet-type-g-duo": {
+      "types": "./icons/outlet-type-g-duo.d.ts",
+      "default": "./icons/outlet-type-g-duo.js"
+    },
+    "./outlet-type-g-duotone": {
+      "types": "./icons/outlet-type-g-duotone.d.ts",
+      "default": "./icons/outlet-type-g-duotone.js"
+    },
+    "./outlet-type-d": {
+      "types": "./icons/outlet-type-d.d.ts",
+      "default": "./icons/outlet-type-d.js"
+    },
+    "./outlet-type-d-solid": {
+      "types": "./icons/outlet-type-d-solid.d.ts",
+      "default": "./icons/outlet-type-d-solid.js"
+    },
+    "./outlet-type-d-duo": {
+      "types": "./icons/outlet-type-d-duo.d.ts",
+      "default": "./icons/outlet-type-d-duo.js"
+    },
+    "./outlet-type-d-duotone": {
+      "types": "./icons/outlet-type-d-duotone.d.ts",
+      "default": "./icons/outlet-type-d-duotone.js"
+    },
+    "./outlet-type-h": {
+      "types": "./icons/outlet-type-h.d.ts",
+      "default": "./icons/outlet-type-h.js"
+    },
+    "./outlet-type-h-solid": {
+      "types": "./icons/outlet-type-h-solid.d.ts",
+      "default": "./icons/outlet-type-h-solid.js"
+    },
+    "./outlet-type-h-duo": {
+      "types": "./icons/outlet-type-h-duo.d.ts",
+      "default": "./icons/outlet-type-h-duo.js"
+    },
+    "./outlet-type-h-duotone": {
+      "types": "./icons/outlet-type-h-duotone.d.ts",
+      "default": "./icons/outlet-type-h-duotone.js"
+    },
+    "./outlet-type-i": {
+      "types": "./icons/outlet-type-i.d.ts",
+      "default": "./icons/outlet-type-i.js"
+    },
+    "./outlet-type-i-solid": {
+      "types": "./icons/outlet-type-i-solid.d.ts",
+      "default": "./icons/outlet-type-i-solid.js"
+    },
+    "./outlet-type-i-duo": {
+      "types": "./icons/outlet-type-i-duo.d.ts",
+      "default": "./icons/outlet-type-i-duo.js"
+    },
+    "./outlet-type-i-duotone": {
+      "types": "./icons/outlet-type-i-duotone.d.ts",
+      "default": "./icons/outlet-type-i-duotone.js"
+    },
+    "./outlet-type-j": {
+      "types": "./icons/outlet-type-j.d.ts",
+      "default": "./icons/outlet-type-j.js"
+    },
+    "./outlet-type-j-solid": {
+      "types": "./icons/outlet-type-j-solid.d.ts",
+      "default": "./icons/outlet-type-j-solid.js"
+    },
+    "./outlet-type-j-duo": {
+      "types": "./icons/outlet-type-j-duo.d.ts",
+      "default": "./icons/outlet-type-j-duo.js"
+    },
+    "./outlet-type-j-duotone": {
+      "types": "./icons/outlet-type-j-duotone.d.ts",
+      "default": "./icons/outlet-type-j-duotone.js"
     },
     "./hand": {
       "types": "./icons/hand.d.ts",

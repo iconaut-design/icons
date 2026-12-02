@@ -33712,6 +33712,232 @@
           "added": "2026-11-26"
         },
         {
+          "name": "outlet-type-a",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type a socket",
+            "ungrounded",
+            "two flat blades",
+            "NEMA 1-15",
+            "United States",
+            "Japan",
+            "Canada",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-c",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type c socket",
+            "Europlug",
+            "two round pins",
+            "ungrounded",
+            "Europe",
+            "Italy",
+            "Portugal",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-d",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type d socket",
+            "indian socket",
+            "bs 546",
+            "india",
+            "nepal",
+            "type m",
+            "outlet-type-m",
+            "power-outlet-type-m",
+            "south african socket",
+            "sans 164-1",
+            "south africa",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-f",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type f socket",
+            "Schuko",
+            "earth clips",
+            "Germany",
+            "Austria",
+            "Netherlands",
+            "Spain",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-g",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type g socket",
+            "BS 1363",
+            "three rectangular slots",
+            "United Kingdom",
+            "UK",
+            "Ireland",
+            "United Arab Emirates",
+            "UAE",
+            "Hong Kong",
+            "Singapore",
+            "Malaysia",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-h",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type h socket",
+            "israeli socket",
+            "three round contacts",
+            "si 32",
+            "israel",
+            "type o",
+            "outlet-type-o",
+            "power-outlet-type-o",
+            "thai socket",
+            "tis 166",
+            "thailand",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-i",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type i socket",
+            "angled blades",
+            "AS/NZS 3112",
+            "Australia",
+            "New Zealand",
+            "Argentina",
+            "China",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
+          "name": "outlet-type-j",
+          "keywords": [
+            "wall socket",
+            "power point",
+            "mains",
+            "receptacle",
+            "travel adapter",
+            "plug type",
+            "type j socket",
+            "swiss socket",
+            "offset earth",
+            "sn 441011",
+            "switzerland",
+            "liechtenstein",
+            "type n",
+            "outlet-type-n",
+            "power-outlet-type-n",
+            "brazilian socket",
+            "nbr 14136",
+            "brazil",
+            "south africa",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-02"
+        },
+        {
           "name": "oven",
           "keywords": [
             "stove",
