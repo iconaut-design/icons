@@ -1,0 +1,70 @@
+{
+  "name": "iconaut-svelte",
+  "version": "2.4.0",
+  "description": "Iconaut icons as Svelte components — one shape per icon, four styles, a real drawing at every native size.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "svelte": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "svelte": "./index.js",
+      "default": "./index.js"
+    },
+    "./types": {
+      "types": "./types.d.ts",
+      "default": "./types.js"
+    },
+    "./icons/*": {
+      "types": "./icons/*.svelte.d.ts",
+      "svelte": "./icons/*.svelte",
+      "default": "./icons/*.svelte"
+    },
+    "./*": {
+      "types": "./icons/*.svelte.d.ts",
+      "svelte": "./icons/*.svelte",
+      "default": "./icons/*.svelte"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "types.js",
+    "types.d.ts",
+    "icons",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "svelte": ">=5"
+  },
+  "keywords": [
+    "icons",
+    "icon",
+    "icon-library",
+    "icon-set",
+    "svelte",
+    "sveltejs",
+    "svelte5",
+    "svelte-icons",
+    "svg",
+    "svg-icons",
+    "line-icons",
+    "solid-icons",
+    "duotone",
+    "iconaut",
+    "figma",
+    "tree-shakeable"
+  ],
+  "homepage": "https://iconaut.design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iconaut-design/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iconaut-design/icons/issues"
+  }
+}

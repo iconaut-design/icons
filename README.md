@@ -17,7 +17,8 @@
 drawing at every native size. MIT licensed, with zero dependencies.
 
 **[Browse them](https://iconaut.design/icons)** · [iconaut.design](https://iconaut.design) · for [React](#install),
-[React Native](#react-native), [AI agents](#ai-coding-agents-mcp), [Figma](#use-it-in-figma) and plain SVG
+[Vue](#vue), [Svelte](#svelte), [React Native](#react-native), [AI agents](#ai-coding-agents-mcp),
+[Figma](#use-it-in-figma) and plain SVG
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/preview-dark.svg">
@@ -42,8 +43,9 @@ import { Rocket, RocketSolid, RocketDuo, RocketDuotone } from "iconaut-react";
 <RocketDuotone />             // duotone: a 25% fill under a full one, no stroke
 ```
 
-**Zero dependencies.** `iconaut-react` installs nothing but itself: `react` (>=17) is a peer
-dependency, so your app's own copy is used. The same goes for `@iconaut/react-native` (peers: `react` and
+**Zero dependencies.** `iconaut-react`, `iconaut-vue` and `iconaut-svelte` install nothing but
+themselves: `react` (>=17), `vue` (>=3.3) and `svelte` (>=5) are peer dependencies, so your
+app's own copy is used. The same goes for `@iconaut/react-native` (peers: `react` and
 `react-native-svg`) and `@iconaut/mcp` (Node's standard library only).
 
 Or take the SVGs: they are plain files with no wrapper, and every path takes
@@ -90,6 +92,54 @@ same folder lucide-react-native uses. Set `color`, since React Native has no inh
 colour and icons default to black. Per-icon paths need Metro's package exports support
 (React Native 0.79 / Expo SDK 53 and later).
 
+### Vue
+
+The same free set as Vue 3 render-function components, with the four styles and native fits:
+
+```bash
+npm i iconaut-vue
+```
+
+```vue
+<script setup>
+import { Rocket, RocketSolid, RocketDuo, RocketDuotone } from "iconaut-vue";
+</script>
+
+<template>
+  <Rocket />                        <!-- the 24px fit -->
+  <Rocket :size="16" />             <!-- the real 16px drawing -->
+  <Rocket :size="18" />             <!-- nearest fit (16) at 18px -->
+  <Rocket :stroke-width="1.25" />
+  <Rocket class="text-blue-500" />
+</template>
+```
+
+`vue` (>=3.3) is a peer dependency. Every icon is also at `iconaut-vue/rocket` and
+`iconaut-vue/icons/rocket`, for bundlers that prefer per-icon imports.
+
+### Svelte
+
+Svelte 5 components, compiled by your app's own toolchain (the package ships `.svelte` source,
+not a precompiled build):
+
+```bash
+npm i iconaut-svelte
+```
+
+```svelte
+<script>
+  import { Rocket, RocketSolid, RocketDuo, RocketDuotone } from "iconaut-svelte";
+</script>
+
+<Rocket />                  <!-- the 24px fit -->
+<Rocket size={16} />        <!-- the real 16px drawing -->
+<Rocket strokeWidth={1.25} />
+<Rocket class="text-blue-500" />
+```
+
+`svelte` (>=5) is a peer dependency. Per-icon paths work the same way:
+`iconaut-svelte/rocket` and `iconaut-svelte/icons/rocket`.
+
 ### AI coding agents (MCP)
 
 An [MCP](https://modelcontextprotocol.io) server lets Claude Code, Cursor and other agents look
@@ -130,6 +180,8 @@ React, shadcn/ui, React Native or plain SVG. In Claude Code, copy it into `.clau
 | `icons/<category>/<name>/<size>/{line,solid,duo,duotone}.svg` | Every icon in its four styles, at its three native fits: `line` is Line, `solid` is Fill, `duo` is Two-tone, `duotone` is Duotone. |
 | `data/icons.json` | Names, categories, keywords, and the per-size stroke tokens. |
 | `packages/react/` | The generated `iconaut-react` package. |
+| `packages/vue/` | The generated `iconaut-vue` package: the same icons as Vue 3 components. |
+| `packages/svelte/` | The generated `iconaut-svelte` package: the same icons as Svelte 5 components. |
 
 ## A real drawing at every size
 
@@ -155,8 +207,9 @@ what makes them swap-safe in Figma: swapping a component keeps the colours you s
 ## 1,722 free, and the rest
 
 These 1,722 icons, in 27 categories, are free under MIT and stay that way — a
-category that shipped free never becomes paid. The specialised Pro packs are not in this
-repository; they ship in the [Figma plugin](https://www.figma.com/community/plugin/1654947060820411920) and are licensed separately
+category that shipped free never becomes paid. The library is 3,070 icons in
+60 categories; the other 1,348, in the 33 Pro packs, are not
+in this repository. They ship in the [Figma plugin](https://www.figma.com/community/plugin/1654947060820411920) and are licensed separately
 (see https://iconaut.design/terms).
 
 ## Requests and contributions

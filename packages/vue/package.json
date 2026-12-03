@@ -1,0 +1,66 @@
+{
+  "name": "iconaut-vue",
+  "version": "2.4.0",
+  "description": "Iconaut icons as Vue components — one shape per icon, four styles, a real drawing at every native size.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./types": {
+      "types": "./types.d.ts",
+      "default": "./types.js"
+    },
+    "./icons/*": {
+      "types": "./icons/*.d.ts",
+      "default": "./icons/*.js"
+    },
+    "./*": {
+      "types": "./icons/*.d.ts",
+      "default": "./icons/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "types.js",
+    "types.d.ts",
+    "icons",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "vue": ">=3.3"
+  },
+  "keywords": [
+    "icons",
+    "icon",
+    "icon-library",
+    "icon-set",
+    "vue",
+    "vue3",
+    "vue-icons",
+    "svg",
+    "svg-icons",
+    "line-icons",
+    "solid-icons",
+    "duotone",
+    "iconaut",
+    "figma",
+    "tree-shakeable"
+  ],
+  "homepage": "https://iconaut.design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iconaut-design/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iconaut-design/icons/issues"
+  }
+}
