@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/iconaut-react"><img src="https://img.shields.io/npm/v/iconaut-react?label=npm&color=1D7FF1&labelColor=1a1d23" alt="npm"></a>
-  <a href="https://www.npmjs.com/package/iconaut-react"><img src="https://img.shields.io/npm/dt/iconaut-react?label=downloads&color=1D7FF1&labelColor=1a1d23" alt="npm downloads"></a>
+  <a href="https://www.npmjs.com/org/iconaut"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Ficonaut-design%2Ficons%2Fmain%2Fdata%2Fdownloads.json&label=downloads&color=1D7FF1&labelColor=1a1d23" alt="npm downloads, all Iconaut packages"></a>
   <a href="LICENSE"><img src="https://img.shields.io/npm/l/iconaut-react?label=license&color=1D7FF1&labelColor=1a1d23" alt="license"></a>
   <a href="https://www.figma.com/community/plugin/1654947060820411920"><img src="https://img.shields.io/badge/Figma-plugin-1D7FF1?logo=figma&logoColor=white&labelColor=1a1d23" alt="Figma plugin"></a>
 </p>
@@ -179,6 +179,7 @@ React, shadcn/ui, React Native or plain SVG. In Claude Code, copy it into `.clau
 |------|------|
 | `icons/<category>/<name>/<size>/{line,solid,duo,duotone}.svg` | Every icon in its four styles, at its three native fits: `line` is Line, `solid` is Fill, `duo` is Two-tone, `duotone` is Duotone. |
 | `data/icons.json` | Names, categories, keywords, and the per-size stroke tokens. |
+| `data/downloads.json` | The combined npm download count behind the badge above, refreshed on every release. |
 | `packages/react/` | The generated `iconaut-react` package. |
 | `packages/vue/` | The generated `iconaut-vue` package: the same icons as Vue 3 components. |
 | `packages/svelte/` | The generated `iconaut-svelte` package: the same icons as Svelte 5 components. |
