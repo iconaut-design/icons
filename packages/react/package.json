@@ -1,6 +1,6 @@
 {
   "name": "iconaut-react",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "description": "Iconaut icons as React components — one shape per icon, four styles, a real drawing at every native size.",
   "license": "MIT",
   "type": "module",
@@ -8516,6 +8516,22 @@
       "types": "./icons/mail-cog-duotone.d.ts",
       "default": "./icons/mail-cog-duotone.js"
     },
+    "./mic-off": {
+      "types": "./icons/mic-off.d.ts",
+      "default": "./icons/mic-off.js"
+    },
+    "./mic-off-solid": {
+      "types": "./icons/mic-off-solid.d.ts",
+      "default": "./icons/mic-off-solid.js"
+    },
+    "./mic-off-duo": {
+      "types": "./icons/mic-off-duo.d.ts",
+      "default": "./icons/mic-off-duo.js"
+    },
+    "./mic-off-duotone": {
+      "types": "./icons/mic-off-duotone.d.ts",
+      "default": "./icons/mic-off-duotone.js"
+    },
     "./phone-call": {
       "types": "./icons/phone-call.d.ts",
       "default": "./icons/phone-call.js"
@@ -12595,6 +12611,70 @@
     "./file-signature-duotone": {
       "types": "./icons/file-signature-duotone.d.ts",
       "default": "./icons/file-signature-duotone.js"
+    },
+    "./hard-drive-check": {
+      "types": "./icons/hard-drive-check.d.ts",
+      "default": "./icons/hard-drive-check.js"
+    },
+    "./hard-drive-check-solid": {
+      "types": "./icons/hard-drive-check-solid.d.ts",
+      "default": "./icons/hard-drive-check-solid.js"
+    },
+    "./hard-drive-check-duo": {
+      "types": "./icons/hard-drive-check-duo.d.ts",
+      "default": "./icons/hard-drive-check-duo.js"
+    },
+    "./hard-drive-check-duotone": {
+      "types": "./icons/hard-drive-check-duotone.d.ts",
+      "default": "./icons/hard-drive-check-duotone.js"
+    },
+    "./hard-drive-plus": {
+      "types": "./icons/hard-drive-plus.d.ts",
+      "default": "./icons/hard-drive-plus.js"
+    },
+    "./hard-drive-plus-solid": {
+      "types": "./icons/hard-drive-plus-solid.d.ts",
+      "default": "./icons/hard-drive-plus-solid.js"
+    },
+    "./hard-drive-plus-duo": {
+      "types": "./icons/hard-drive-plus-duo.d.ts",
+      "default": "./icons/hard-drive-plus-duo.js"
+    },
+    "./hard-drive-plus-duotone": {
+      "types": "./icons/hard-drive-plus-duotone.d.ts",
+      "default": "./icons/hard-drive-plus-duotone.js"
+    },
+    "./hard-drive-x": {
+      "types": "./icons/hard-drive-x.d.ts",
+      "default": "./icons/hard-drive-x.js"
+    },
+    "./hard-drive-x-solid": {
+      "types": "./icons/hard-drive-x-solid.d.ts",
+      "default": "./icons/hard-drive-x-solid.js"
+    },
+    "./hard-drive-x-duo": {
+      "types": "./icons/hard-drive-x-duo.d.ts",
+      "default": "./icons/hard-drive-x-duo.js"
+    },
+    "./hard-drive-x-duotone": {
+      "types": "./icons/hard-drive-x-duotone.d.ts",
+      "default": "./icons/hard-drive-x-duotone.js"
+    },
+    "./hard-drive-alert": {
+      "types": "./icons/hard-drive-alert.d.ts",
+      "default": "./icons/hard-drive-alert.js"
+    },
+    "./hard-drive-alert-solid": {
+      "types": "./icons/hard-drive-alert-solid.d.ts",
+      "default": "./icons/hard-drive-alert-solid.js"
+    },
+    "./hard-drive-alert-duo": {
+      "types": "./icons/hard-drive-alert-duo.d.ts",
+      "default": "./icons/hard-drive-alert-duo.js"
+    },
+    "./hard-drive-alert-duotone": {
+      "types": "./icons/hard-drive-alert-duotone.d.ts",
+      "default": "./icons/hard-drive-alert-duotone.js"
     },
     "./credit-card": {
       "types": "./icons/credit-card.d.ts",
@@ -21556,6 +21636,22 @@
       "types": "./icons/abacus-duotone.d.ts",
       "default": "./icons/abacus-duotone.js"
     },
+    "./flashcards": {
+      "types": "./icons/flashcards.d.ts",
+      "default": "./icons/flashcards.js"
+    },
+    "./flashcards-solid": {
+      "types": "./icons/flashcards-solid.d.ts",
+      "default": "./icons/flashcards-solid.js"
+    },
+    "./flashcards-duo": {
+      "types": "./icons/flashcards-duo.d.ts",
+      "default": "./icons/flashcards-duo.js"
+    },
+    "./flashcards-duotone": {
+      "types": "./icons/flashcards-duotone.d.ts",
+      "default": "./icons/flashcards-duotone.js"
+    },
     "./student": {
       "types": "./icons/student.d.ts",
       "default": "./icons/student.js"
@@ -25716,6 +25812,22 @@
       "types": "./icons/outlet-type-j-duotone.d.ts",
       "default": "./icons/outlet-type-j-duotone.js"
     },
+    "./intercom": {
+      "types": "./icons/intercom.d.ts",
+      "default": "./icons/intercom.js"
+    },
+    "./intercom-solid": {
+      "types": "./icons/intercom-solid.d.ts",
+      "default": "./icons/intercom-solid.js"
+    },
+    "./intercom-duo": {
+      "types": "./icons/intercom-duo.d.ts",
+      "default": "./icons/intercom-duo.js"
+    },
+    "./intercom-duotone": {
+      "types": "./icons/intercom-duotone.d.ts",
+      "default": "./icons/intercom-duotone.js"
+    },
     "./hand": {
       "types": "./icons/hand.d.ts",
       "default": "./icons/hand.js"
@@ -27267,6 +27379,1126 @@
     "./nodes-cycle-duotone": {
       "types": "./icons/nodes-cycle-duotone.d.ts",
       "default": "./icons/nodes-cycle-duotone.js"
+    },
+    "./react": {
+      "types": "./icons/react.d.ts",
+      "default": "./icons/react.js"
+    },
+    "./react-solid": {
+      "types": "./icons/react-solid.d.ts",
+      "default": "./icons/react-solid.js"
+    },
+    "./react-duo": {
+      "types": "./icons/react-duo.d.ts",
+      "default": "./icons/react-duo.js"
+    },
+    "./react-duotone": {
+      "types": "./icons/react-duotone.d.ts",
+      "default": "./icons/react-duotone.js"
+    },
+    "./vue": {
+      "types": "./icons/vue.d.ts",
+      "default": "./icons/vue.js"
+    },
+    "./vue-solid": {
+      "types": "./icons/vue-solid.d.ts",
+      "default": "./icons/vue-solid.js"
+    },
+    "./vue-duo": {
+      "types": "./icons/vue-duo.d.ts",
+      "default": "./icons/vue-duo.js"
+    },
+    "./vue-duotone": {
+      "types": "./icons/vue-duotone.d.ts",
+      "default": "./icons/vue-duotone.js"
+    },
+    "./svelte": {
+      "types": "./icons/svelte.d.ts",
+      "default": "./icons/svelte.js"
+    },
+    "./svelte-solid": {
+      "types": "./icons/svelte-solid.d.ts",
+      "default": "./icons/svelte-solid.js"
+    },
+    "./svelte-duo": {
+      "types": "./icons/svelte-duo.d.ts",
+      "default": "./icons/svelte-duo.js"
+    },
+    "./svelte-duotone": {
+      "types": "./icons/svelte-duotone.d.ts",
+      "default": "./icons/svelte-duotone.js"
+    },
+    "./angular": {
+      "types": "./icons/angular.d.ts",
+      "default": "./icons/angular.js"
+    },
+    "./angular-solid": {
+      "types": "./icons/angular-solid.d.ts",
+      "default": "./icons/angular-solid.js"
+    },
+    "./angular-duo": {
+      "types": "./icons/angular-duo.d.ts",
+      "default": "./icons/angular-duo.js"
+    },
+    "./angular-duotone": {
+      "types": "./icons/angular-duotone.d.ts",
+      "default": "./icons/angular-duotone.js"
+    },
+    "./flutter": {
+      "types": "./icons/flutter.d.ts",
+      "default": "./icons/flutter.js"
+    },
+    "./flutter-solid": {
+      "types": "./icons/flutter-solid.d.ts",
+      "default": "./icons/flutter-solid.js"
+    },
+    "./flutter-duo": {
+      "types": "./icons/flutter-duo.d.ts",
+      "default": "./icons/flutter-duo.js"
+    },
+    "./flutter-duotone": {
+      "types": "./icons/flutter-duotone.d.ts",
+      "default": "./icons/flutter-duotone.js"
+    },
+    "./typescript": {
+      "types": "./icons/typescript.d.ts",
+      "default": "./icons/typescript.js"
+    },
+    "./typescript-solid": {
+      "types": "./icons/typescript-solid.d.ts",
+      "default": "./icons/typescript-solid.js"
+    },
+    "./typescript-duo": {
+      "types": "./icons/typescript-duo.d.ts",
+      "default": "./icons/typescript-duo.js"
+    },
+    "./typescript-duotone": {
+      "types": "./icons/typescript-duotone.d.ts",
+      "default": "./icons/typescript-duotone.js"
+    },
+    "./javascript": {
+      "types": "./icons/javascript.d.ts",
+      "default": "./icons/javascript.js"
+    },
+    "./javascript-solid": {
+      "types": "./icons/javascript-solid.d.ts",
+      "default": "./icons/javascript-solid.js"
+    },
+    "./javascript-duo": {
+      "types": "./icons/javascript-duo.d.ts",
+      "default": "./icons/javascript-duo.js"
+    },
+    "./javascript-duotone": {
+      "types": "./icons/javascript-duotone.d.ts",
+      "default": "./icons/javascript-duotone.js"
+    },
+    "./golang": {
+      "types": "./icons/golang.d.ts",
+      "default": "./icons/golang.js"
+    },
+    "./golang-solid": {
+      "types": "./icons/golang-solid.d.ts",
+      "default": "./icons/golang-solid.js"
+    },
+    "./golang-duo": {
+      "types": "./icons/golang-duo.d.ts",
+      "default": "./icons/golang-duo.js"
+    },
+    "./golang-duotone": {
+      "types": "./icons/golang-duotone.d.ts",
+      "default": "./icons/golang-duotone.js"
+    },
+    "./php": {
+      "types": "./icons/php.d.ts",
+      "default": "./icons/php.js"
+    },
+    "./php-solid": {
+      "types": "./icons/php-solid.d.ts",
+      "default": "./icons/php-solid.js"
+    },
+    "./php-duo": {
+      "types": "./icons/php-duo.d.ts",
+      "default": "./icons/php-duo.js"
+    },
+    "./php-duotone": {
+      "types": "./icons/php-duotone.d.ts",
+      "default": "./icons/php-duotone.js"
+    },
+    "./java": {
+      "types": "./icons/java.d.ts",
+      "default": "./icons/java.js"
+    },
+    "./java-solid": {
+      "types": "./icons/java-solid.d.ts",
+      "default": "./icons/java-solid.js"
+    },
+    "./java-duo": {
+      "types": "./icons/java-duo.d.ts",
+      "default": "./icons/java-duo.js"
+    },
+    "./java-duotone": {
+      "types": "./icons/java-duotone.d.ts",
+      "default": "./icons/java-duotone.js"
+    },
+    "./npm": {
+      "types": "./icons/npm.d.ts",
+      "default": "./icons/npm.js"
+    },
+    "./npm-solid": {
+      "types": "./icons/npm-solid.d.ts",
+      "default": "./icons/npm-solid.js"
+    },
+    "./npm-duo": {
+      "types": "./icons/npm-duo.d.ts",
+      "default": "./icons/npm-duo.js"
+    },
+    "./npm-duotone": {
+      "types": "./icons/npm-duotone.d.ts",
+      "default": "./icons/npm-duotone.js"
+    },
+    "./python": {
+      "types": "./icons/python.d.ts",
+      "default": "./icons/python.js"
+    },
+    "./python-solid": {
+      "types": "./icons/python-solid.d.ts",
+      "default": "./icons/python-solid.js"
+    },
+    "./python-duo": {
+      "types": "./icons/python-duo.d.ts",
+      "default": "./icons/python-duo.js"
+    },
+    "./python-duotone": {
+      "types": "./icons/python-duotone.d.ts",
+      "default": "./icons/python-duotone.js"
+    },
+    "./swift": {
+      "types": "./icons/swift.d.ts",
+      "default": "./icons/swift.js"
+    },
+    "./swift-solid": {
+      "types": "./icons/swift-solid.d.ts",
+      "default": "./icons/swift-solid.js"
+    },
+    "./swift-duo": {
+      "types": "./icons/swift-duo.d.ts",
+      "default": "./icons/swift-duo.js"
+    },
+    "./swift-duotone": {
+      "types": "./icons/swift-duotone.d.ts",
+      "default": "./icons/swift-duotone.js"
+    },
+    "./firefox": {
+      "types": "./icons/firefox.d.ts",
+      "default": "./icons/firefox.js"
+    },
+    "./firefox-solid": {
+      "types": "./icons/firefox-solid.d.ts",
+      "default": "./icons/firefox-solid.js"
+    },
+    "./firefox-duo": {
+      "types": "./icons/firefox-duo.d.ts",
+      "default": "./icons/firefox-duo.js"
+    },
+    "./firefox-duotone": {
+      "types": "./icons/firefox-duotone.d.ts",
+      "default": "./icons/firefox-duotone.js"
+    },
+    "./postgresql": {
+      "types": "./icons/postgresql.d.ts",
+      "default": "./icons/postgresql.js"
+    },
+    "./postgresql-solid": {
+      "types": "./icons/postgresql-solid.d.ts",
+      "default": "./icons/postgresql-solid.js"
+    },
+    "./postgresql-duo": {
+      "types": "./icons/postgresql-duo.d.ts",
+      "default": "./icons/postgresql-duo.js"
+    },
+    "./postgresql-duotone": {
+      "types": "./icons/postgresql-duotone.d.ts",
+      "default": "./icons/postgresql-duotone.js"
+    },
+    "./mongodb": {
+      "types": "./icons/mongodb.d.ts",
+      "default": "./icons/mongodb.js"
+    },
+    "./mongodb-solid": {
+      "types": "./icons/mongodb-solid.d.ts",
+      "default": "./icons/mongodb-solid.js"
+    },
+    "./mongodb-duo": {
+      "types": "./icons/mongodb-duo.d.ts",
+      "default": "./icons/mongodb-duo.js"
+    },
+    "./mongodb-duotone": {
+      "types": "./icons/mongodb-duotone.d.ts",
+      "default": "./icons/mongodb-duotone.js"
+    },
+    "./mysql": {
+      "types": "./icons/mysql.d.ts",
+      "default": "./icons/mysql.js"
+    },
+    "./mysql-solid": {
+      "types": "./icons/mysql-solid.d.ts",
+      "default": "./icons/mysql-solid.js"
+    },
+    "./mysql-duo": {
+      "types": "./icons/mysql-duo.d.ts",
+      "default": "./icons/mysql-duo.js"
+    },
+    "./mysql-duotone": {
+      "types": "./icons/mysql-duotone.d.ts",
+      "default": "./icons/mysql-duotone.js"
+    },
+    "./nodejs": {
+      "types": "./icons/nodejs.d.ts",
+      "default": "./icons/nodejs.js"
+    },
+    "./nodejs-solid": {
+      "types": "./icons/nodejs-solid.d.ts",
+      "default": "./icons/nodejs-solid.js"
+    },
+    "./nodejs-duo": {
+      "types": "./icons/nodejs-duo.d.ts",
+      "default": "./icons/nodejs-duo.js"
+    },
+    "./nodejs-duotone": {
+      "types": "./icons/nodejs-duotone.d.ts",
+      "default": "./icons/nodejs-duotone.js"
+    },
+    "./rust": {
+      "types": "./icons/rust.d.ts",
+      "default": "./icons/rust.js"
+    },
+    "./rust-solid": {
+      "types": "./icons/rust-solid.d.ts",
+      "default": "./icons/rust-solid.js"
+    },
+    "./rust-duo": {
+      "types": "./icons/rust-duo.d.ts",
+      "default": "./icons/rust-duo.js"
+    },
+    "./rust-duotone": {
+      "types": "./icons/rust-duotone.d.ts",
+      "default": "./icons/rust-duotone.js"
+    },
+    "./docker": {
+      "types": "./icons/docker.d.ts",
+      "default": "./icons/docker.js"
+    },
+    "./docker-solid": {
+      "types": "./icons/docker-solid.d.ts",
+      "default": "./icons/docker-solid.js"
+    },
+    "./docker-duo": {
+      "types": "./icons/docker-duo.d.ts",
+      "default": "./icons/docker-duo.js"
+    },
+    "./docker-duotone": {
+      "types": "./icons/docker-duotone.d.ts",
+      "default": "./icons/docker-duotone.js"
+    },
+    "./git": {
+      "types": "./icons/git.d.ts",
+      "default": "./icons/git.js"
+    },
+    "./git-solid": {
+      "types": "./icons/git-solid.d.ts",
+      "default": "./icons/git-solid.js"
+    },
+    "./git-duo": {
+      "types": "./icons/git-duo.d.ts",
+      "default": "./icons/git-duo.js"
+    },
+    "./git-duotone": {
+      "types": "./icons/git-duotone.d.ts",
+      "default": "./icons/git-duotone.js"
+    },
+    "./gitlab": {
+      "types": "./icons/gitlab.d.ts",
+      "default": "./icons/gitlab.js"
+    },
+    "./gitlab-solid": {
+      "types": "./icons/gitlab-solid.d.ts",
+      "default": "./icons/gitlab-solid.js"
+    },
+    "./gitlab-duo": {
+      "types": "./icons/gitlab-duo.d.ts",
+      "default": "./icons/gitlab-duo.js"
+    },
+    "./gitlab-duotone": {
+      "types": "./icons/gitlab-duotone.d.ts",
+      "default": "./icons/gitlab-duotone.js"
+    },
+    "./chrome": {
+      "types": "./icons/chrome.d.ts",
+      "default": "./icons/chrome.js"
+    },
+    "./chrome-solid": {
+      "types": "./icons/chrome-solid.d.ts",
+      "default": "./icons/chrome-solid.js"
+    },
+    "./chrome-duo": {
+      "types": "./icons/chrome-duo.d.ts",
+      "default": "./icons/chrome-duo.js"
+    },
+    "./chrome-duotone": {
+      "types": "./icons/chrome-duotone.d.ts",
+      "default": "./icons/chrome-duotone.js"
+    },
+    "./stream": {
+      "types": "./icons/stream.d.ts",
+      "default": "./icons/stream.js"
+    },
+    "./stream-solid": {
+      "types": "./icons/stream-solid.d.ts",
+      "default": "./icons/stream-solid.js"
+    },
+    "./stream-duo": {
+      "types": "./icons/stream-duo.d.ts",
+      "default": "./icons/stream-duo.js"
+    },
+    "./stream-duotone": {
+      "types": "./icons/stream-duotone.d.ts",
+      "default": "./icons/stream-duotone.js"
+    },
+    "./safari": {
+      "types": "./icons/safari.d.ts",
+      "default": "./icons/safari.js"
+    },
+    "./safari-solid": {
+      "types": "./icons/safari-solid.d.ts",
+      "default": "./icons/safari-solid.js"
+    },
+    "./safari-duo": {
+      "types": "./icons/safari-duo.d.ts",
+      "default": "./icons/safari-duo.js"
+    },
+    "./safari-duotone": {
+      "types": "./icons/safari-duotone.d.ts",
+      "default": "./icons/safari-duotone.js"
+    },
+    "./opera": {
+      "types": "./icons/opera.d.ts",
+      "default": "./icons/opera.js"
+    },
+    "./opera-solid": {
+      "types": "./icons/opera-solid.d.ts",
+      "default": "./icons/opera-solid.js"
+    },
+    "./opera-duo": {
+      "types": "./icons/opera-duo.d.ts",
+      "default": "./icons/opera-duo.js"
+    },
+    "./opera-duotone": {
+      "types": "./icons/opera-duotone.d.ts",
+      "default": "./icons/opera-duotone.js"
+    },
+    "./microsoft-edge": {
+      "types": "./icons/microsoft-edge.d.ts",
+      "default": "./icons/microsoft-edge.js"
+    },
+    "./microsoft-edge-solid": {
+      "types": "./icons/microsoft-edge-solid.d.ts",
+      "default": "./icons/microsoft-edge-solid.js"
+    },
+    "./microsoft-edge-duo": {
+      "types": "./icons/microsoft-edge-duo.d.ts",
+      "default": "./icons/microsoft-edge-duo.js"
+    },
+    "./microsoft-edge-duotone": {
+      "types": "./icons/microsoft-edge-duotone.d.ts",
+      "default": "./icons/microsoft-edge-duotone.js"
+    },
+    "./android": {
+      "types": "./icons/android.d.ts",
+      "default": "./icons/android.js"
+    },
+    "./android-solid": {
+      "types": "./icons/android-solid.d.ts",
+      "default": "./icons/android-solid.js"
+    },
+    "./android-duo": {
+      "types": "./icons/android-duo.d.ts",
+      "default": "./icons/android-duo.js"
+    },
+    "./android-duotone": {
+      "types": "./icons/android-duotone.d.ts",
+      "default": "./icons/android-duotone.js"
+    },
+    "./windows": {
+      "types": "./icons/windows.d.ts",
+      "default": "./icons/windows.js"
+    },
+    "./windows-solid": {
+      "types": "./icons/windows-solid.d.ts",
+      "default": "./icons/windows-solid.js"
+    },
+    "./windows-duo": {
+      "types": "./icons/windows-duo.d.ts",
+      "default": "./icons/windows-duo.js"
+    },
+    "./windows-duotone": {
+      "types": "./icons/windows-duotone.d.ts",
+      "default": "./icons/windows-duotone.js"
+    },
+    "./linux": {
+      "types": "./icons/linux.d.ts",
+      "default": "./icons/linux.js"
+    },
+    "./linux-solid": {
+      "types": "./icons/linux-solid.d.ts",
+      "default": "./icons/linux-solid.js"
+    },
+    "./linux-duo": {
+      "types": "./icons/linux-duo.d.ts",
+      "default": "./icons/linux-duo.js"
+    },
+    "./linux-duotone": {
+      "types": "./icons/linux-duotone.d.ts",
+      "default": "./icons/linux-duotone.js"
+    },
+    "./ubuntu": {
+      "types": "./icons/ubuntu.d.ts",
+      "default": "./icons/ubuntu.js"
+    },
+    "./ubuntu-solid": {
+      "types": "./icons/ubuntu-solid.d.ts",
+      "default": "./icons/ubuntu-solid.js"
+    },
+    "./ubuntu-duo": {
+      "types": "./icons/ubuntu-duo.d.ts",
+      "default": "./icons/ubuntu-duo.js"
+    },
+    "./ubuntu-duotone": {
+      "types": "./icons/ubuntu-duotone.d.ts",
+      "default": "./icons/ubuntu-duotone.js"
+    },
+    "./slack": {
+      "types": "./icons/slack.d.ts",
+      "default": "./icons/slack.js"
+    },
+    "./slack-solid": {
+      "types": "./icons/slack-solid.d.ts",
+      "default": "./icons/slack-solid.js"
+    },
+    "./slack-duo": {
+      "types": "./icons/slack-duo.d.ts",
+      "default": "./icons/slack-duo.js"
+    },
+    "./slack-duotone": {
+      "types": "./icons/slack-duotone.d.ts",
+      "default": "./icons/slack-duotone.js"
+    },
+    "./notion": {
+      "types": "./icons/notion.d.ts",
+      "default": "./icons/notion.js"
+    },
+    "./notion-solid": {
+      "types": "./icons/notion-solid.d.ts",
+      "default": "./icons/notion-solid.js"
+    },
+    "./notion-duo": {
+      "types": "./icons/notion-duo.d.ts",
+      "default": "./icons/notion-duo.js"
+    },
+    "./notion-duotone": {
+      "types": "./icons/notion-duotone.d.ts",
+      "default": "./icons/notion-duotone.js"
+    },
+    "./jira": {
+      "types": "./icons/jira.d.ts",
+      "default": "./icons/jira.js"
+    },
+    "./jira-solid": {
+      "types": "./icons/jira-solid.d.ts",
+      "default": "./icons/jira-solid.js"
+    },
+    "./jira-duo": {
+      "types": "./icons/jira-duo.d.ts",
+      "default": "./icons/jira-duo.js"
+    },
+    "./jira-duotone": {
+      "types": "./icons/jira-duotone.d.ts",
+      "default": "./icons/jira-duotone.js"
+    },
+    "./trello": {
+      "types": "./icons/trello.d.ts",
+      "default": "./icons/trello.js"
+    },
+    "./trello-solid": {
+      "types": "./icons/trello-solid.d.ts",
+      "default": "./icons/trello-solid.js"
+    },
+    "./trello-duo": {
+      "types": "./icons/trello-duo.d.ts",
+      "default": "./icons/trello-duo.js"
+    },
+    "./trello-duotone": {
+      "types": "./icons/trello-duotone.d.ts",
+      "default": "./icons/trello-duotone.js"
+    },
+    "./cloudflare": {
+      "types": "./icons/cloudflare.d.ts",
+      "default": "./icons/cloudflare.js"
+    },
+    "./cloudflare-solid": {
+      "types": "./icons/cloudflare-solid.d.ts",
+      "default": "./icons/cloudflare-solid.js"
+    },
+    "./cloudflare-duo": {
+      "types": "./icons/cloudflare-duo.d.ts",
+      "default": "./icons/cloudflare-duo.js"
+    },
+    "./cloudflare-duotone": {
+      "types": "./icons/cloudflare-duotone.d.ts",
+      "default": "./icons/cloudflare-duotone.js"
+    },
+    "./stripe": {
+      "types": "./icons/stripe.d.ts",
+      "default": "./icons/stripe.js"
+    },
+    "./stripe-solid": {
+      "types": "./icons/stripe-solid.d.ts",
+      "default": "./icons/stripe-solid.js"
+    },
+    "./stripe-duo": {
+      "types": "./icons/stripe-duo.d.ts",
+      "default": "./icons/stripe-duo.js"
+    },
+    "./stripe-duotone": {
+      "types": "./icons/stripe-duotone.d.ts",
+      "default": "./icons/stripe-duotone.js"
+    },
+    "./paypal": {
+      "types": "./icons/paypal.d.ts",
+      "default": "./icons/paypal.js"
+    },
+    "./paypal-solid": {
+      "types": "./icons/paypal-solid.d.ts",
+      "default": "./icons/paypal-solid.js"
+    },
+    "./paypal-duo": {
+      "types": "./icons/paypal-duo.d.ts",
+      "default": "./icons/paypal-duo.js"
+    },
+    "./paypal-duotone": {
+      "types": "./icons/paypal-duotone.d.ts",
+      "default": "./icons/paypal-duotone.js"
+    },
+    "./visa": {
+      "types": "./icons/visa.d.ts",
+      "default": "./icons/visa.js"
+    },
+    "./visa-solid": {
+      "types": "./icons/visa-solid.d.ts",
+      "default": "./icons/visa-solid.js"
+    },
+    "./visa-duo": {
+      "types": "./icons/visa-duo.d.ts",
+      "default": "./icons/visa-duo.js"
+    },
+    "./visa-duotone": {
+      "types": "./icons/visa-duotone.d.ts",
+      "default": "./icons/visa-duotone.js"
+    },
+    "./mastercard": {
+      "types": "./icons/mastercard.d.ts",
+      "default": "./icons/mastercard.js"
+    },
+    "./mastercard-solid": {
+      "types": "./icons/mastercard-solid.d.ts",
+      "default": "./icons/mastercard-solid.js"
+    },
+    "./mastercard-duo": {
+      "types": "./icons/mastercard-duo.d.ts",
+      "default": "./icons/mastercard-duo.js"
+    },
+    "./mastercard-duotone": {
+      "types": "./icons/mastercard-duotone.d.ts",
+      "default": "./icons/mastercard-duotone.js"
+    },
+    "./openai": {
+      "types": "./icons/openai.d.ts",
+      "default": "./icons/openai.js"
+    },
+    "./openai-solid": {
+      "types": "./icons/openai-solid.d.ts",
+      "default": "./icons/openai-solid.js"
+    },
+    "./openai-duo": {
+      "types": "./icons/openai-duo.d.ts",
+      "default": "./icons/openai-duo.js"
+    },
+    "./openai-duotone": {
+      "types": "./icons/openai-duotone.d.ts",
+      "default": "./icons/openai-duotone.js"
+    },
+    "./claude": {
+      "types": "./icons/claude.d.ts",
+      "default": "./icons/claude.js"
+    },
+    "./claude-solid": {
+      "types": "./icons/claude-solid.d.ts",
+      "default": "./icons/claude-solid.js"
+    },
+    "./claude-duo": {
+      "types": "./icons/claude-duo.d.ts",
+      "default": "./icons/claude-duo.js"
+    },
+    "./claude-duotone": {
+      "types": "./icons/claude-duotone.d.ts",
+      "default": "./icons/claude-duotone.js"
+    },
+    "./anthropic": {
+      "types": "./icons/anthropic.d.ts",
+      "default": "./icons/anthropic.js"
+    },
+    "./anthropic-solid": {
+      "types": "./icons/anthropic-solid.d.ts",
+      "default": "./icons/anthropic-solid.js"
+    },
+    "./anthropic-duo": {
+      "types": "./icons/anthropic-duo.d.ts",
+      "default": "./icons/anthropic-duo.js"
+    },
+    "./anthropic-duotone": {
+      "types": "./icons/anthropic-duotone.d.ts",
+      "default": "./icons/anthropic-duotone.js"
+    },
+    "./gemini": {
+      "types": "./icons/gemini.d.ts",
+      "default": "./icons/gemini.js"
+    },
+    "./gemini-solid": {
+      "types": "./icons/gemini-solid.d.ts",
+      "default": "./icons/gemini-solid.js"
+    },
+    "./gemini-duo": {
+      "types": "./icons/gemini-duo.d.ts",
+      "default": "./icons/gemini-duo.js"
+    },
+    "./gemini-duotone": {
+      "types": "./icons/gemini-duotone.d.ts",
+      "default": "./icons/gemini-duotone.js"
+    },
+    "./mistral": {
+      "types": "./icons/mistral.d.ts",
+      "default": "./icons/mistral.js"
+    },
+    "./mistral-solid": {
+      "types": "./icons/mistral-solid.d.ts",
+      "default": "./icons/mistral-solid.js"
+    },
+    "./mistral-duo": {
+      "types": "./icons/mistral-duo.d.ts",
+      "default": "./icons/mistral-duo.js"
+    },
+    "./mistral-duotone": {
+      "types": "./icons/mistral-duotone.d.ts",
+      "default": "./icons/mistral-duotone.js"
+    },
+    "./huggingface": {
+      "types": "./icons/huggingface.d.ts",
+      "default": "./icons/huggingface.js"
+    },
+    "./huggingface-solid": {
+      "types": "./icons/huggingface-solid.d.ts",
+      "default": "./icons/huggingface-solid.js"
+    },
+    "./huggingface-duo": {
+      "types": "./icons/huggingface-duo.d.ts",
+      "default": "./icons/huggingface-duo.js"
+    },
+    "./huggingface-duotone": {
+      "types": "./icons/huggingface-duotone.d.ts",
+      "default": "./icons/huggingface-duotone.js"
+    },
+    "./ollama": {
+      "types": "./icons/ollama.d.ts",
+      "default": "./icons/ollama.js"
+    },
+    "./ollama-solid": {
+      "types": "./icons/ollama-solid.d.ts",
+      "default": "./icons/ollama-solid.js"
+    },
+    "./ollama-duo": {
+      "types": "./icons/ollama-duo.d.ts",
+      "default": "./icons/ollama-duo.js"
+    },
+    "./ollama-duotone": {
+      "types": "./icons/ollama-duotone.d.ts",
+      "default": "./icons/ollama-duotone.js"
+    },
+    "./grok-build": {
+      "types": "./icons/grok-build.d.ts",
+      "default": "./icons/grok-build.js"
+    },
+    "./grok-build-solid": {
+      "types": "./icons/grok-build-solid.d.ts",
+      "default": "./icons/grok-build-solid.js"
+    },
+    "./grok-build-duo": {
+      "types": "./icons/grok-build-duo.d.ts",
+      "default": "./icons/grok-build-duo.js"
+    },
+    "./grok-build-duotone": {
+      "types": "./icons/grok-build-duotone.d.ts",
+      "default": "./icons/grok-build-duotone.js"
+    },
+    "./perplexity": {
+      "types": "./icons/perplexity.d.ts",
+      "default": "./icons/perplexity.js"
+    },
+    "./perplexity-solid": {
+      "types": "./icons/perplexity-solid.d.ts",
+      "default": "./icons/perplexity-solid.js"
+    },
+    "./perplexity-duo": {
+      "types": "./icons/perplexity-duo.d.ts",
+      "default": "./icons/perplexity-duo.js"
+    },
+    "./perplexity-duotone": {
+      "types": "./icons/perplexity-duotone.d.ts",
+      "default": "./icons/perplexity-duotone.js"
+    },
+    "./deepseek": {
+      "types": "./icons/deepseek.d.ts",
+      "default": "./icons/deepseek.js"
+    },
+    "./deepseek-solid": {
+      "types": "./icons/deepseek-solid.d.ts",
+      "default": "./icons/deepseek-solid.js"
+    },
+    "./deepseek-duo": {
+      "types": "./icons/deepseek-duo.d.ts",
+      "default": "./icons/deepseek-duo.js"
+    },
+    "./deepseek-duotone": {
+      "types": "./icons/deepseek-duotone.d.ts",
+      "default": "./icons/deepseek-duotone.js"
+    },
+    "./grok": {
+      "types": "./icons/grok.d.ts",
+      "default": "./icons/grok.js"
+    },
+    "./grok-solid": {
+      "types": "./icons/grok-solid.d.ts",
+      "default": "./icons/grok-solid.js"
+    },
+    "./grok-duo": {
+      "types": "./icons/grok-duo.d.ts",
+      "default": "./icons/grok-duo.js"
+    },
+    "./grok-duotone": {
+      "types": "./icons/grok-duotone.d.ts",
+      "default": "./icons/grok-duotone.js"
+    },
+    "./qwen": {
+      "types": "./icons/qwen.d.ts",
+      "default": "./icons/qwen.js"
+    },
+    "./qwen-solid": {
+      "types": "./icons/qwen-solid.d.ts",
+      "default": "./icons/qwen-solid.js"
+    },
+    "./qwen-duo": {
+      "types": "./icons/qwen-duo.d.ts",
+      "default": "./icons/qwen-duo.js"
+    },
+    "./qwen-duotone": {
+      "types": "./icons/qwen-duotone.d.ts",
+      "default": "./icons/qwen-duotone.js"
+    },
+    "./cohere": {
+      "types": "./icons/cohere.d.ts",
+      "default": "./icons/cohere.js"
+    },
+    "./cohere-solid": {
+      "types": "./icons/cohere-solid.d.ts",
+      "default": "./icons/cohere-solid.js"
+    },
+    "./cohere-duo": {
+      "types": "./icons/cohere-duo.d.ts",
+      "default": "./icons/cohere-duo.js"
+    },
+    "./cohere-duotone": {
+      "types": "./icons/cohere-duotone.d.ts",
+      "default": "./icons/cohere-duotone.js"
+    },
+    "./midjourney": {
+      "types": "./icons/midjourney.d.ts",
+      "default": "./icons/midjourney.js"
+    },
+    "./midjourney-solid": {
+      "types": "./icons/midjourney-solid.d.ts",
+      "default": "./icons/midjourney-solid.js"
+    },
+    "./midjourney-duo": {
+      "types": "./icons/midjourney-duo.d.ts",
+      "default": "./icons/midjourney-duo.js"
+    },
+    "./midjourney-duotone": {
+      "types": "./icons/midjourney-duotone.d.ts",
+      "default": "./icons/midjourney-duotone.js"
+    },
+    "./stability-ai": {
+      "types": "./icons/stability-ai.d.ts",
+      "default": "./icons/stability-ai.js"
+    },
+    "./stability-ai-solid": {
+      "types": "./icons/stability-ai-solid.d.ts",
+      "default": "./icons/stability-ai-solid.js"
+    },
+    "./stability-ai-duo": {
+      "types": "./icons/stability-ai-duo.d.ts",
+      "default": "./icons/stability-ai-duo.js"
+    },
+    "./stability-ai-duotone": {
+      "types": "./icons/stability-ai-duotone.d.ts",
+      "default": "./icons/stability-ai-duotone.js"
+    },
+    "./supabase": {
+      "types": "./icons/supabase.d.ts",
+      "default": "./icons/supabase.js"
+    },
+    "./supabase-solid": {
+      "types": "./icons/supabase-solid.d.ts",
+      "default": "./icons/supabase-solid.js"
+    },
+    "./supabase-duo": {
+      "types": "./icons/supabase-duo.d.ts",
+      "default": "./icons/supabase-duo.js"
+    },
+    "./supabase-duotone": {
+      "types": "./icons/supabase-duotone.d.ts",
+      "default": "./icons/supabase-duotone.js"
+    },
+    "./vercel": {
+      "types": "./icons/vercel.d.ts",
+      "default": "./icons/vercel.js"
+    },
+    "./vercel-solid": {
+      "types": "./icons/vercel-solid.d.ts",
+      "default": "./icons/vercel-solid.js"
+    },
+    "./vercel-duo": {
+      "types": "./icons/vercel-duo.d.ts",
+      "default": "./icons/vercel-duo.js"
+    },
+    "./vercel-duotone": {
+      "types": "./icons/vercel-duotone.d.ts",
+      "default": "./icons/vercel-duotone.js"
+    },
+    "./netlify": {
+      "types": "./icons/netlify.d.ts",
+      "default": "./icons/netlify.js"
+    },
+    "./netlify-solid": {
+      "types": "./icons/netlify-solid.d.ts",
+      "default": "./icons/netlify-solid.js"
+    },
+    "./netlify-duo": {
+      "types": "./icons/netlify-duo.d.ts",
+      "default": "./icons/netlify-duo.js"
+    },
+    "./netlify-duotone": {
+      "types": "./icons/netlify-duotone.d.ts",
+      "default": "./icons/netlify-duotone.js"
+    },
+    "./terraform": {
+      "types": "./icons/terraform.d.ts",
+      "default": "./icons/terraform.js"
+    },
+    "./terraform-solid": {
+      "types": "./icons/terraform-solid.d.ts",
+      "default": "./icons/terraform-solid.js"
+    },
+    "./terraform-duo": {
+      "types": "./icons/terraform-duo.d.ts",
+      "default": "./icons/terraform-duo.js"
+    },
+    "./terraform-duotone": {
+      "types": "./icons/terraform-duotone.d.ts",
+      "default": "./icons/terraform-duotone.js"
+    },
+    "./kubernetes": {
+      "types": "./icons/kubernetes.d.ts",
+      "default": "./icons/kubernetes.js"
+    },
+    "./kubernetes-solid": {
+      "types": "./icons/kubernetes-solid.d.ts",
+      "default": "./icons/kubernetes-solid.js"
+    },
+    "./kubernetes-duo": {
+      "types": "./icons/kubernetes-duo.d.ts",
+      "default": "./icons/kubernetes-duo.js"
+    },
+    "./kubernetes-duotone": {
+      "types": "./icons/kubernetes-duotone.d.ts",
+      "default": "./icons/kubernetes-duotone.js"
+    },
+    "./behance": {
+      "types": "./icons/behance.d.ts",
+      "default": "./icons/behance.js"
+    },
+    "./behance-solid": {
+      "types": "./icons/behance-solid.d.ts",
+      "default": "./icons/behance-solid.js"
+    },
+    "./behance-duo": {
+      "types": "./icons/behance-duo.d.ts",
+      "default": "./icons/behance-duo.js"
+    },
+    "./behance-duotone": {
+      "types": "./icons/behance-duotone.d.ts",
+      "default": "./icons/behance-duotone.js"
+    },
+    "./dribbble": {
+      "types": "./icons/dribbble.d.ts",
+      "default": "./icons/dribbble.js"
+    },
+    "./dribbble-solid": {
+      "types": "./icons/dribbble-solid.d.ts",
+      "default": "./icons/dribbble-solid.js"
+    },
+    "./dribbble-duo": {
+      "types": "./icons/dribbble-duo.d.ts",
+      "default": "./icons/dribbble-duo.js"
+    },
+    "./dribbble-duotone": {
+      "types": "./icons/dribbble-duotone.d.ts",
+      "default": "./icons/dribbble-duotone.js"
+    },
+    "./sketch-app": {
+      "types": "./icons/sketch-app.d.ts",
+      "default": "./icons/sketch-app.js"
+    },
+    "./sketch-app-solid": {
+      "types": "./icons/sketch-app-solid.d.ts",
+      "default": "./icons/sketch-app-solid.js"
+    },
+    "./sketch-app-duo": {
+      "types": "./icons/sketch-app-duo.d.ts",
+      "default": "./icons/sketch-app-duo.js"
+    },
+    "./sketch-app-duotone": {
+      "types": "./icons/sketch-app-duotone.d.ts",
+      "default": "./icons/sketch-app-duotone.js"
+    },
+    "./webflow": {
+      "types": "./icons/webflow.d.ts",
+      "default": "./icons/webflow.js"
+    },
+    "./webflow-solid": {
+      "types": "./icons/webflow-solid.d.ts",
+      "default": "./icons/webflow-solid.js"
+    },
+    "./webflow-duo": {
+      "types": "./icons/webflow-duo.d.ts",
+      "default": "./icons/webflow-duo.js"
+    },
+    "./webflow-duotone": {
+      "types": "./icons/webflow-duotone.d.ts",
+      "default": "./icons/webflow-duotone.js"
+    },
+    "./steam": {
+      "types": "./icons/steam.d.ts",
+      "default": "./icons/steam.js"
+    },
+    "./steam-solid": {
+      "types": "./icons/steam-solid.d.ts",
+      "default": "./icons/steam-solid.js"
+    },
+    "./steam-duo": {
+      "types": "./icons/steam-duo.d.ts",
+      "default": "./icons/steam-duo.js"
+    },
+    "./steam-duotone": {
+      "types": "./icons/steam-duotone.d.ts",
+      "default": "./icons/steam-duotone.js"
+    },
+    "./playstation": {
+      "types": "./icons/playstation.d.ts",
+      "default": "./icons/playstation.js"
+    },
+    "./playstation-solid": {
+      "types": "./icons/playstation-solid.d.ts",
+      "default": "./icons/playstation-solid.js"
+    },
+    "./playstation-duo": {
+      "types": "./icons/playstation-duo.d.ts",
+      "default": "./icons/playstation-duo.js"
+    },
+    "./playstation-duotone": {
+      "types": "./icons/playstation-duotone.d.ts",
+      "default": "./icons/playstation-duotone.js"
+    },
+    "./xbox": {
+      "types": "./icons/xbox.d.ts",
+      "default": "./icons/xbox.js"
+    },
+    "./xbox-solid": {
+      "types": "./icons/xbox-solid.d.ts",
+      "default": "./icons/xbox-solid.js"
+    },
+    "./xbox-duo": {
+      "types": "./icons/xbox-duo.d.ts",
+      "default": "./icons/xbox-duo.js"
+    },
+    "./xbox-duotone": {
+      "types": "./icons/xbox-duotone.d.ts",
+      "default": "./icons/xbox-duotone.js"
+    },
+    "./netflix": {
+      "types": "./icons/netflix.d.ts",
+      "default": "./icons/netflix.js"
+    },
+    "./netflix-solid": {
+      "types": "./icons/netflix-solid.d.ts",
+      "default": "./icons/netflix-solid.js"
+    },
+    "./netflix-duo": {
+      "types": "./icons/netflix-duo.d.ts",
+      "default": "./icons/netflix-duo.js"
+    },
+    "./netflix-duotone": {
+      "types": "./icons/netflix-duotone.d.ts",
+      "default": "./icons/netflix-duotone.js"
+    },
+    "./vimeo": {
+      "types": "./icons/vimeo.d.ts",
+      "default": "./icons/vimeo.js"
+    },
+    "./vimeo-solid": {
+      "types": "./icons/vimeo-solid.d.ts",
+      "default": "./icons/vimeo-solid.js"
+    },
+    "./vimeo-duo": {
+      "types": "./icons/vimeo-duo.d.ts",
+      "default": "./icons/vimeo-duo.js"
+    },
+    "./vimeo-duotone": {
+      "types": "./icons/vimeo-duotone.d.ts",
+      "default": "./icons/vimeo-duotone.js"
+    },
+    "./soundcloud": {
+      "types": "./icons/soundcloud.d.ts",
+      "default": "./icons/soundcloud.js"
+    },
+    "./soundcloud-solid": {
+      "types": "./icons/soundcloud-solid.d.ts",
+      "default": "./icons/soundcloud-solid.js"
+    },
+    "./soundcloud-duo": {
+      "types": "./icons/soundcloud-duo.d.ts",
+      "default": "./icons/soundcloud-duo.js"
+    },
+    "./soundcloud-duotone": {
+      "types": "./icons/soundcloud-duotone.d.ts",
+      "default": "./icons/soundcloud-duotone.js"
     },
     "./x-twitter": {
       "types": "./icons/x-twitter.d.ts",

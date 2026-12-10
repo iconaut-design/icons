@@ -1,0 +1,6 @@
+# Overrides .gitignore for `flutter pub publish`: the generated lib/ files ARE the package, so only
+# local tool state is left out. See .gitignore for why the two differ.
+.dart_tool/
+build/
+pubspec.lock
+.flutter-plugins*

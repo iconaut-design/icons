@@ -13,12 +13,12 @@
   <a href="https://www.figma.com/community/plugin/1654947060820411920"><img src="https://img.shields.io/badge/Figma-plugin-1D7FF1?logo=figma&logoColor=white&labelColor=1a1d23" alt="Figma plugin"></a>
 </p>
 
-1,722 free icons in **line, two-tone, duotone and fill**, drawn on one 24px grid, with a real
+1,799 free icons in **line, two-tone, duotone and fill**, drawn on one 24px grid, with a real
 drawing at every native size. MIT licensed, with zero dependencies.
 
 **[Browse them](https://iconaut.design/icons)** · [iconaut.design](https://iconaut.design) · for [React](#install),
-[Vue](#vue), [Svelte](#svelte), [React Native](#react-native), [AI agents](#ai-coding-agents-mcp),
-[Figma](#use-it-in-figma) and plain SVG
+[Vue](#vue), [Svelte](#svelte), [Angular](#angular), [Astro](#astro), [React Native](#react-native),
+[Flutter](#flutter), [AI agents](#ai-coding-agents-mcp), [Figma](#use-it-in-figma) and plain SVG
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/preview-dark.svg">
@@ -43,10 +43,11 @@ import { Rocket, RocketSolid, RocketDuo, RocketDuotone } from "iconaut-react";
 <RocketDuotone />             // duotone: a 25% fill under a full one, no stroke
 ```
 
-**Zero dependencies.** `iconaut-react`, `iconaut-vue` and `iconaut-svelte` install nothing but
-themselves: `react` (>=17), `vue` (>=3.3) and `svelte` (>=5) are peer dependencies, so your
-app's own copy is used. The same goes for `@iconaut/react-native` (peers: `react` and
-`react-native-svg`) and `@iconaut/mcp` (Node's standard library only).
+**Zero dependencies.** `iconaut-react`, `iconaut-vue`, `iconaut-svelte`, `iconaut-angular` and
+`iconaut-astro` install nothing but themselves: `react` (>=17), `vue` (>=3.3), `svelte` (>=5),
+`@angular/core` (>=17) and `astro` (>=4) are peer dependencies, so your app's own copy is used.
+The same goes for `@iconaut/react-native` (peers: `react` and `react-native-svg`), `iconaut_flutter` (the
+Flutter SDK only) and `@iconaut/mcp` (Node's standard library only).
 
 Or take the SVGs: they are plain files with no wrapper, and every path takes
 `currentColor`, so an icon inherits whatever text colour is in scope. Every file is on the
@@ -140,6 +141,80 @@ npm i iconaut-svelte
 `svelte` (>=5) is a peer dependency. Per-icon paths work the same way:
 `iconaut-svelte/rocket` and `iconaut-svelte/icons/rocket`.
 
+### Angular
+
+One standalone directive, `IconautIcon`, on the `<svg>` itself, and every icon as plain,
+tree-shakeable data:
+
+```bash
+npm i iconaut-angular
+```
+
+```ts
+import { Component } from "@angular/core";
+import { IconautIcon, Rocket, RocketDuo } from "iconaut-angular";
+
+@Component({
+  selector: "app-launch",
+  imports: [IconautIcon],
+  template: `
+    <svg [iconautIcon]="Rocket"></svg>                       <!-- the 24px fit -->
+    <svg [iconautIcon]="Rocket" [size]="16"></svg>           <!-- the real 16px drawing -->
+    <svg [iconautIcon]="Rocket" [strokeWidth]="1.25"></svg>
+    <svg [iconautIcon]="RocketDuo" class="text-blue-500"></svg>
+  `,
+})
+export class LaunchComponent {
+  protected readonly Rocket = Rocket;
+  protected readonly RocketDuo = RocketDuo;
+}
+```
+
+`@angular/core` (>=17) is the only peer dependency, and it renders under Angular SSR too.
+
+### Astro
+
+Astro components that render to plain `<svg>` at build time, with no client JavaScript:
+
+```bash
+npm i iconaut-astro
+```
+
+```astro
+---
+import { Rocket, RocketDuo } from "iconaut-astro";
+---
+
+<Rocket />                    <!-- the 24px fit -->
+<Rocket size={16} />          <!-- the real 16px drawing -->
+<Rocket strokeWidth={1.25} />
+<RocketDuo class="text-blue-500" />
+```
+
+`astro` (>=4) is a peer dependency. Per-icon paths: `iconaut-astro/rocket` and
+`iconaut-astro/icons/rocket`.
+
+### Flutter
+
+The same icons for Flutter, drawn with a `CustomPainter` rather than an icon font, so the stroke
+width, the two-tone layers and the per-size drawings survive:
+
+```bash
+flutter pub add iconaut_flutter
+```
+
+```dart
+import 'package:iconaut_flutter/iconaut_flutter.dart';
+
+IconautIcon(IconautIcons.rocket)                      // the 24px fit
+IconautIcon(IconautIcons.rocket, size: 16)            // the real 16px drawing
+IconautIcon(IconautIcons.rocket, strokeWidth: 1.25)
+IconautIcon(IconautIcons.rocketDuo, color: Colors.indigo)
+```
+
+Size and colour follow the ambient `IconTheme`, like Flutter's `Icon`. No dependencies beyond the
+Flutter SDK.
+
 ### AI coding agents (MCP)
 
 An [MCP](https://modelcontextprotocol.io) server lets Claude Code, Cursor and other agents look
@@ -168,7 +243,7 @@ React, shadcn/ui, React Native or plain SVG. In Claude Code, copy it into `.clau
 ## Use it in Figma
 
 - **[The free library file](https://www.figma.com/community/file/1687034537485391013)**: every free icon as a Figma component, in line,
-  two-tone and fill (duotone isn't in the library yet), at 16, 20 and 24px, with round and sharp corners. Because each icon is one
+  two-tone, duotone and fill, at 16, 20 and 24px, with round and sharp corners. Because each icon is one
   shape, swapping one component for another keeps the colour you set on it.
 - **[The plugin](https://www.figma.com/community/plugin/1654947060820411920)**: search by meaning, set the style (line, two-tone, duotone or fill),
   size, stroke and tint before you insert, and browse the Pro packs.
@@ -183,6 +258,9 @@ React, shadcn/ui, React Native or plain SVG. In Claude Code, copy it into `.clau
 | `packages/react/` | The generated `iconaut-react` package. |
 | `packages/vue/` | The generated `iconaut-vue` package: the same icons as Vue 3 components. |
 | `packages/svelte/` | The generated `iconaut-svelte` package: the same icons as Svelte 5 components. |
+| `packages/angular/` | The generated `iconaut-angular` package: a standalone directive and the icons as data. |
+| `packages/astro/` | The generated `iconaut-astro` package: the same icons as Astro components. |
+| `packages/flutter/` | The generated `iconaut_flutter` package (pub.dev): the same icons for Flutter. |
 
 ## A real drawing at every size
 
@@ -205,11 +283,11 @@ fills it at 25% and strokes it on top; `duotone` has no stroke at all: a 25% fil
 same shape on top at full strength. That is also
 what makes them swap-safe in Figma: swapping a component keeps the colours you set on it.
 
-## 1,722 free, and the rest
+## 1,799 free, and the rest
 
-These 1,722 icons, in 27 categories, are free under MIT and stay that way — a
-category that shipped free never becomes paid. The library is 3,070 icons in
-60 categories; the other 1,348, in the 33 Pro packs, are not
+These 1,799 icons, in 28 categories, are free under MIT and stay that way — a
+category that shipped free never becomes paid. The library is 3,147 icons in
+61 categories; the other 1,348, in the 33 Pro packs, are not
 in this repository. They ship in the [Figma plugin](https://www.figma.com/community/plugin/1654947060820411920) and are licensed separately
 (see https://iconaut.design/terms).
 

@@ -1,0 +1,12 @@
+name: iconaut_flutter_example
+description: Shows the four Iconaut styles.
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  iconaut_flutter:
+    path: ../

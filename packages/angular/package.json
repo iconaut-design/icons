@@ -1,0 +1,67 @@
+{
+  "name": "iconaut-angular",
+  "version": "2.5.0",
+  "description": "Iconaut icons for Angular: one shape per icon, four styles, a real drawing at every native size. One standalone directive, tree-shakeable icon data.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "module": "./index.js",
+  "typings": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./directive": {
+      "types": "./iconaut-icon.d.ts",
+      "default": "./iconaut-icon.js"
+    },
+    "./icons/*": {
+      "types": "./icons/*.d.ts",
+      "default": "./icons/*.js"
+    },
+    "./*": {
+      "types": "./icons/*.d.ts",
+      "default": "./icons/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "iconaut-icon.js",
+    "iconaut-icon.d.ts",
+    "icons",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@angular/core": ">=17.0.0"
+  },
+  "keywords": [
+    "icons",
+    "icon",
+    "icon-library",
+    "icon-set",
+    "angular",
+    "angular-icons",
+    "ng",
+    "standalone",
+    "svg",
+    "svg-icons",
+    "line-icons",
+    "solid-icons",
+    "duotone",
+    "iconaut",
+    "figma",
+    "tree-shakeable"
+  ],
+  "homepage": "https://iconaut.design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iconaut-design/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iconaut-design/icons/issues"
+  }
+}

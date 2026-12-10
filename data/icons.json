@@ -11834,6 +11834,28 @@
           "added": "2026-05-12"
         },
         {
+          "name": "mic-off",
+          "keywords": [
+            "mute microphone",
+            "join muted",
+            "mic-muted",
+            "microphone off",
+            "voice input disabled",
+            "recording paused",
+            "silence yourself",
+            "conference call",
+            "audio input",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
           "name": "paperclip",
           "keywords": [
             "attach",
@@ -17323,6 +17345,90 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "hard-drive-alert",
+          "keywords": [
+            "disk",
+            "storage",
+            "ssd",
+            "hdd",
+            "low disk space",
+            "storage warning",
+            "volume nearly full",
+            "drive health",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "hard-drive-check",
+          "keywords": [
+            "disk",
+            "storage",
+            "ssd",
+            "hdd",
+            "verified backup",
+            "healthy volume",
+            "drive ready",
+            "diagnostics passed",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "hard-drive-plus",
+          "keywords": [
+            "disk",
+            "storage",
+            "ssd",
+            "hdd",
+            "add storage",
+            "attach volume",
+            "connect external disk",
+            "mount device",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "hard-drive-x",
+          "keywords": [
+            "disk",
+            "storage",
+            "ssd",
+            "hdd",
+            "failed disk",
+            "disconnected volume",
+            "offline storage",
+            "device error",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
         },
         {
           "name": "newspaper",
@@ -28754,6 +28860,28 @@
           "added": "2026-07-02"
         },
         {
+          "name": "flashcards",
+          "keywords": [
+            "study deck",
+            "spaced repetition",
+            "active recall",
+            "index cards",
+            "exam prep",
+            "study cards",
+            "quiz",
+            "memorization",
+            "vocabulary practice",
+            "education"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
           "name": "flask",
           "keywords": [
             "chemistry",
@@ -33472,6 +33600,28 @@
           "added": "2026-11-25"
         },
         {
+          "name": "intercom",
+          "keywords": [
+            "entry-panel",
+            "entry panel",
+            "door phone",
+            "apartment buzzer",
+            "building entry",
+            "visitor management",
+            "call station",
+            "talkback",
+            "door entry system",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
           "name": "kettle",
           "keywords": [
             "boil",
@@ -36752,6 +36902,1393 @@
             "duotone"
           ],
           "added": "2026-07-29"
+        }
+      ]
+    },
+    {
+      "id": "brands",
+      "label": "Brands",
+      "icons": [
+        {
+          "name": "android",
+          "keywords": [
+            "google android",
+            "bugdroid",
+            "android studio",
+            "mobile operating system",
+            "aosp",
+            "apk",
+            "mobile development",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "angular",
+          "keywords": [
+            "google",
+            "typescript",
+            "frontend framework",
+            "components",
+            "web applications",
+            "ng cli",
+            "dependency injection",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "anthropic",
+          "keywords": [
+            "anthropic ai",
+            "anthropic api",
+            "claude developer platform",
+            "ai lab",
+            "language model",
+            "artificial intelligence",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "behance",
+          "keywords": [
+            "adobe behance",
+            "be portfolio",
+            "creative network",
+            "design portfolio",
+            "design showcase",
+            "creative work",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "chrome",
+          "keywords": [
+            "google chrome",
+            "chromium",
+            "web browser",
+            "internet",
+            "blink",
+            "chromebook",
+            "web platform",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "claude",
+          "keywords": [
+            "anthropic claude",
+            "claude code",
+            "sonnet",
+            "opus",
+            "haiku",
+            "ai assistant",
+            "language model",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "cloudflare",
+          "keywords": [
+            "cloudflare cdn",
+            "edge network",
+            "dns",
+            "content delivery",
+            "workers",
+            "network security",
+            "reverse proxy",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "cohere",
+          "keywords": [
+            "cohere ai",
+            "command r",
+            "north",
+            "command model",
+            "rerank",
+            "enterprise ai",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "deepseek",
+          "keywords": [
+            "deepseek ai",
+            "deep seek",
+            "whale",
+            "deepseek r1",
+            "deepseek v3",
+            "language model",
+            "reasoning model",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "docker",
+          "keywords": [
+            "docker engine",
+            "container",
+            "whale",
+            "compose",
+            "image registry",
+            "devops",
+            "containerization",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "dribbble",
+          "keywords": [
+            "dribbble design",
+            "design shots",
+            "designer portfolio",
+            "basketball logo",
+            "design community",
+            "design inspiration"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "firefox",
+          "keywords": [
+            "mozilla",
+            "firefox browser",
+            "web browser",
+            "gecko",
+            "web development",
+            "browser engine",
+            "fire fox",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "flutter",
+          "keywords": [
+            "google",
+            "dart",
+            "cross-platform app",
+            "widget toolkit",
+            "mobile sdk",
+            "frontend framework",
+            "android",
+            "ios",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "gemini",
+          "keywords": [
+            "google gemini",
+            "gemini api",
+            "google ai",
+            "gemini app",
+            "multimodal",
+            "ai assistant",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "git",
+          "keywords": [
+            "source control",
+            "version control",
+            "branch",
+            "commit",
+            "repository",
+            "merge",
+            "distributed vcs",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "gitlab",
+          "keywords": [
+            "tanuki",
+            "git hosting",
+            "devsecops",
+            "continuous integration",
+            "merge request",
+            "project",
+            "pipeline",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "golang",
+          "keywords": [
+            "go language",
+            "go programming",
+            "google",
+            "gopher",
+            "compiler",
+            "goroutine",
+            "backend",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "grok",
+          "keywords": [
+            "grok ai",
+            "xai",
+            "grok chatbot",
+            "grok imagine",
+            "ai assistant",
+            "language model",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "grok-build",
+          "keywords": [
+            "cursor",
+            "cursor ide",
+            "grok build",
+            "code editor",
+            "coding agent",
+            "anysphere",
+            "ai development",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "huggingface",
+          "keywords": [
+            "hugging face",
+            "model hub",
+            "datasets",
+            "transformers",
+            "machine learning",
+            "hugging chat",
+            "ai models",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "java",
+          "keywords": [
+            "jvm",
+            "jdk",
+            "oracle",
+            "coffee cup",
+            "bytecode",
+            "programming language",
+            "virtual machine",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "javascript",
+          "keywords": [
+            "js",
+            "ecmascript",
+            "browser scripting",
+            "frontend language",
+            "web development",
+            "programming",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "jira",
+          "keywords": [
+            "atlassian jira",
+            "issue tracker",
+            "agile",
+            "sprint",
+            "software project",
+            "scrum",
+            "backlog",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "kubernetes",
+          "keywords": [
+            "k8s",
+            "container orchestration",
+            "kubernetes cluster",
+            "kubectl",
+            "cloud native",
+            "container platform",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "linux",
+          "keywords": [
+            "tux",
+            "gnu linux",
+            "linux kernel",
+            "open source",
+            "operating system",
+            "penguin",
+            "distro",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "mastercard",
+          "keywords": [
+            "master card",
+            "payment network",
+            "bank card",
+            "credit card",
+            "debit card",
+            "card acceptance",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "microsoft-edge",
+          "keywords": [
+            "edge",
+            "edge browser",
+            "microsoft browser",
+            "chromium",
+            "webview2",
+            "web browser",
+            "surf",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "midjourney",
+          "keywords": [
+            "midjourney ai",
+            "image generator",
+            "image generation",
+            "sailboat",
+            "ai art",
+            "niji",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "mistral",
+          "keywords": [
+            "mistral ai",
+            "le chat",
+            "mistral api",
+            "codestral",
+            "mixtral",
+            "language model",
+            "ai lab",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "mongodb",
+          "keywords": [
+            "mongo",
+            "document database",
+            "nosql",
+            "bson",
+            "mongodb atlas",
+            "database server",
+            "developer",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "mysql",
+          "keywords": [
+            "my sql",
+            "sakila",
+            "oracle",
+            "dolphin",
+            "sql",
+            "relational database",
+            "database server",
+            "developer",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "netflix",
+          "keywords": [
+            "netflix streaming",
+            "on demand",
+            "television",
+            "film service",
+            "media provider",
+            "n ribbon",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "netlify",
+          "keywords": [
+            "netlify deploy",
+            "netlify platform",
+            "jamstack",
+            "static hosting",
+            "netlify functions",
+            "site deployment",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "nodejs",
+          "keywords": [
+            "node.js",
+            "node js",
+            "javascript runtime",
+            "server",
+            "backend",
+            "v8",
+            "openjs",
+            "event loop",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "notion",
+          "keywords": [
+            "notion workspace",
+            "knowledge base",
+            "wiki",
+            "notes",
+            "team documents",
+            "project database",
+            "productivity",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "npm",
+          "keywords": [
+            "node package manager",
+            "npmjs",
+            "javascript packages",
+            "registry",
+            "dependencies",
+            "nodejs",
+            "cli",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "ollama",
+          "keywords": [
+            "local models",
+            "ollama llama",
+            "model runner",
+            "local inference",
+            "llm",
+            "open weights",
+            "ai tools",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "openai",
+          "keywords": [
+            "open ai",
+            "chatgpt",
+            "gpt",
+            "openai api",
+            "blossom",
+            "language model",
+            "artificial intelligence",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "opera",
+          "keywords": [
+            "opera browser",
+            "opera one",
+            "opera gx",
+            "opera mini",
+            "web browser",
+            "internet",
+            "portal",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "paypal",
+          "keywords": [
+            "pay pal",
+            "paypal checkout",
+            "digital wallet",
+            "online payment",
+            "merchant",
+            "money transfer",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "perplexity",
+          "keywords": [
+            "perplexity ai",
+            "answer engine",
+            "search assistant",
+            "ai search",
+            "sonar",
+            "research assistant",
+            "comet",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "php",
+          "keywords": [
+            "php language",
+            "server-side scripting",
+            "hypertext preprocessor",
+            "web development",
+            "backend",
+            "runtime",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "playstation",
+          "keywords": [
+            "play station",
+            "sony interactive entertainment",
+            "ps5",
+            "ps4",
+            "game console",
+            "psn",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "postgresql",
+          "keywords": [
+            "postgres",
+            "pgsql",
+            "sql",
+            "relational database",
+            "slonik",
+            "elephant",
+            "open source",
+            "database server",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "python",
+          "keywords": [
+            "py",
+            "cpython",
+            "programming language",
+            "python software foundation",
+            "pip",
+            "pypi",
+            "developer",
+            "snakes",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "qwen",
+          "keywords": [
+            "alibaba cloud",
+            "tongyi qianwen",
+            "qwen chat",
+            "qwen studio",
+            "language model",
+            "qwen coder",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "react",
+          "keywords": [
+            "reactjs",
+            "react.js",
+            "react native",
+            "meta",
+            "jsx",
+            "javascript",
+            "components",
+            "frontend",
+            "framework",
+            "web",
+            "logo"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "rust",
+          "keywords": [
+            "rustlang",
+            "systems programming",
+            "cargo",
+            "rustc",
+            "memory safety",
+            "crates",
+            "compiler",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "safari",
+          "keywords": [
+            "apple safari",
+            "web browser",
+            "webkit",
+            "compass",
+            "ipad",
+            "iphone",
+            "macos",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "sketch-app",
+          "keywords": [
+            "sketch design tool",
+            "sketch for mac",
+            "vector editor",
+            "interface design",
+            "sketch diamond",
+            "design prototype",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "slack",
+          "keywords": [
+            "slack workspace",
+            "team chat",
+            "channel",
+            "team messaging",
+            "huddle",
+            "collaboration",
+            "salesforce",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "soundcloud",
+          "keywords": [
+            "sound cloud",
+            "audio streaming",
+            "music hosting",
+            "waveform cloud",
+            "music platform",
+            "audio source",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "stability-ai",
+          "keywords": [
+            "stability ai",
+            "stable diffusion",
+            "stable audio",
+            "stable image",
+            "generative ai",
+            "image generation",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "steam",
+          "keywords": [
+            "steam gaming",
+            "valve",
+            "pc games",
+            "steam deck",
+            "steamworks",
+            "game storefront",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "stream",
+          "keywords": [
+            "stream",
+            "getstream",
+            "streaming",
+            "chat",
+            "video",
+            "feeds",
+            "api",
+            "sdk",
+            "real-time",
+            "messaging",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "stripe",
+          "keywords": [
+            "stripe payments",
+            "checkout",
+            "payment processor",
+            "billing",
+            "merchant",
+            "payments api",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "supabase",
+          "keywords": [
+            "supabase database",
+            "postgres backend",
+            "backend as a service",
+            "open source firebase alternative",
+            "database platform",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "svelte",
+          "keywords": [
+            "sveltejs",
+            "sveltekit",
+            "compiler",
+            "runes",
+            "javascript",
+            "frontend",
+            "framework",
+            "logo"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "swift",
+          "keywords": [
+            "swiftlang",
+            "apple",
+            "programming language",
+            "swiftui",
+            "ios",
+            "xcode",
+            "compiler",
+            "developer",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "terraform",
+          "keywords": [
+            "hashicorp terraform",
+            "infrastructure as code",
+            "terraform cloud",
+            "iac",
+            "provisioning",
+            "terraform cli",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "trello",
+          "keywords": [
+            "atlassian trello",
+            "kanban board",
+            "project board",
+            "cards",
+            "workflow",
+            "task management",
+            "lists",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "typescript",
+          "keywords": [
+            "ts",
+            "typed javascript",
+            "microsoft",
+            "type checker",
+            "frontend language",
+            "programming",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "ubuntu",
+          "keywords": [
+            "canonical",
+            "ubuntu linux",
+            "linux distribution",
+            "circle of friends",
+            "debian based",
+            "ubuntu desktop",
+            "linux server",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "vercel",
+          "keywords": [
+            "vercel platform",
+            "deployment platform",
+            "frontend hosting",
+            "next js hosting",
+            "vercel triangle",
+            "geist",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "vimeo",
+          "keywords": [
+            "vimeo video",
+            "video hosting",
+            "video platform",
+            "film portfolio",
+            "video player",
+            "streaming video",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "visa",
+          "keywords": [
+            "visa card",
+            "payment network",
+            "credit card",
+            "debit card",
+            "card issuer",
+            "merchant acceptance",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "vue",
+          "keywords": [
+            "vuejs",
+            "vue.js",
+            "composition api",
+            "javascript",
+            "frontend",
+            "components",
+            "framework",
+            "logo"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "webflow",
+          "keywords": [
+            "webflow sites",
+            "visual web design",
+            "website builder",
+            "visual development",
+            "no code cms",
+            "webflow designer",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "windows",
+          "keywords": [
+            "microsoft windows",
+            "windows os",
+            "win32",
+            "windows desktop",
+            "pc",
+            "operating system",
+            "uwp",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
+        },
+        {
+          "name": "xbox",
+          "keywords": [
+            "x box",
+            "microsoft gaming",
+            "series x",
+            "series s",
+            "game pass",
+            "game console",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-10"
         }
       ]
     },

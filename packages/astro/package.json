@@ -1,0 +1,59 @@
+{
+  "name": "iconaut-astro",
+  "version": "2.5.0",
+  "description": "Iconaut icons as Astro components: one shape per icon, four styles, a real drawing at every native size, zero client JavaScript.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./types": {
+      "types": "./types.d.ts",
+      "default": "./types.js"
+    },
+    "./icons/*": "./icons/*.astro",
+    "./*": "./icons/*.astro",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "types.js",
+    "types.d.ts",
+    "icons",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "astro": ">=4"
+  },
+  "keywords": [
+    "icons",
+    "icon",
+    "icon-library",
+    "icon-set",
+    "astro",
+    "astro-component",
+    "withastro",
+    "astro-icons",
+    "svg",
+    "svg-icons",
+    "line-icons",
+    "solid-icons",
+    "duotone",
+    "iconaut",
+    "figma"
+  ],
+  "homepage": "https://iconaut.design",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iconaut-design/icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iconaut-design/icons/issues"
+  }
+}
