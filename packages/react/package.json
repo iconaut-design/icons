@@ -1,6 +1,6 @@
 {
   "name": "iconaut-react",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "Iconaut icons as React components — one shape per icon, four styles, a real drawing at every native size.",
   "license": "MIT",
   "type": "module",
@@ -8564,6 +8564,22 @@
       "types": "./icons/phone-forwarded-duotone.d.ts",
       "default": "./icons/phone-forwarded-duotone.js"
     },
+    "./phone-check": {
+      "types": "./icons/phone-check.d.ts",
+      "default": "./icons/phone-check.js"
+    },
+    "./phone-check-solid": {
+      "types": "./icons/phone-check-solid.d.ts",
+      "default": "./icons/phone-check-solid.js"
+    },
+    "./phone-check-duo": {
+      "types": "./icons/phone-check-duo.d.ts",
+      "default": "./icons/phone-check-duo.js"
+    },
+    "./phone-check-duotone": {
+      "types": "./icons/phone-check-duotone.d.ts",
+      "default": "./icons/phone-check-duotone.js"
+    },
     "./inbox-check": {
       "types": "./icons/inbox-check.d.ts",
       "default": "./icons/inbox-check.js"
@@ -10771,6 +10787,54 @@
     "./hd-duotone": {
       "types": "./icons/hd-duotone.d.ts",
       "default": "./icons/hd-duotone.js"
+    },
+    "./resolution-sd": {
+      "types": "./icons/resolution-sd.d.ts",
+      "default": "./icons/resolution-sd.js"
+    },
+    "./resolution-sd-solid": {
+      "types": "./icons/resolution-sd-solid.d.ts",
+      "default": "./icons/resolution-sd-solid.js"
+    },
+    "./resolution-sd-duo": {
+      "types": "./icons/resolution-sd-duo.d.ts",
+      "default": "./icons/resolution-sd-duo.js"
+    },
+    "./resolution-sd-duotone": {
+      "types": "./icons/resolution-sd-duotone.d.ts",
+      "default": "./icons/resolution-sd-duotone.js"
+    },
+    "./resolution-4k": {
+      "types": "./icons/resolution-4k.d.ts",
+      "default": "./icons/resolution-4k.js"
+    },
+    "./resolution-4k-solid": {
+      "types": "./icons/resolution-4k-solid.d.ts",
+      "default": "./icons/resolution-4k-solid.js"
+    },
+    "./resolution-4k-duo": {
+      "types": "./icons/resolution-4k-duo.d.ts",
+      "default": "./icons/resolution-4k-duo.js"
+    },
+    "./resolution-4k-duotone": {
+      "types": "./icons/resolution-4k-duotone.d.ts",
+      "default": "./icons/resolution-4k-duotone.js"
+    },
+    "./resolution-5k": {
+      "types": "./icons/resolution-5k.d.ts",
+      "default": "./icons/resolution-5k.js"
+    },
+    "./resolution-5k-solid": {
+      "types": "./icons/resolution-5k-solid.d.ts",
+      "default": "./icons/resolution-5k-solid.js"
+    },
+    "./resolution-5k-duo": {
+      "types": "./icons/resolution-5k-duo.d.ts",
+      "default": "./icons/resolution-5k-duo.js"
+    },
+    "./resolution-5k-duotone": {
+      "types": "./icons/resolution-5k-duotone.d.ts",
+      "default": "./icons/resolution-5k-duotone.js"
     },
     "./circuit-board": {
       "types": "./icons/circuit-board.d.ts",
@@ -14436,6 +14500,38 @@
       "types": "./icons/sun-snow-duotone.d.ts",
       "default": "./icons/sun-snow-duotone.js"
     },
+    "./moonrise": {
+      "types": "./icons/moonrise.d.ts",
+      "default": "./icons/moonrise.js"
+    },
+    "./moonrise-solid": {
+      "types": "./icons/moonrise-solid.d.ts",
+      "default": "./icons/moonrise-solid.js"
+    },
+    "./moonrise-duo": {
+      "types": "./icons/moonrise-duo.d.ts",
+      "default": "./icons/moonrise-duo.js"
+    },
+    "./moonrise-duotone": {
+      "types": "./icons/moonrise-duotone.d.ts",
+      "default": "./icons/moonrise-duotone.js"
+    },
+    "./moonset": {
+      "types": "./icons/moonset.d.ts",
+      "default": "./icons/moonset.js"
+    },
+    "./moonset-solid": {
+      "types": "./icons/moonset-solid.d.ts",
+      "default": "./icons/moonset-solid.js"
+    },
+    "./moonset-duo": {
+      "types": "./icons/moonset-duo.d.ts",
+      "default": "./icons/moonset-duo.js"
+    },
+    "./moonset-duotone": {
+      "types": "./icons/moonset-duotone.d.ts",
+      "default": "./icons/moonset-duotone.js"
+    },
     "./bar-chart": {
       "types": "./icons/bar-chart.d.ts",
       "default": "./icons/bar-chart.js"
@@ -16067,6 +16163,22 @@
     "./alarm-snooze-duotone": {
       "types": "./icons/alarm-snooze-duotone.d.ts",
       "default": "./icons/alarm-snooze-duotone.js"
+    },
+    "./timer-off": {
+      "types": "./icons/timer-off.d.ts",
+      "default": "./icons/timer-off.js"
+    },
+    "./timer-off-solid": {
+      "types": "./icons/timer-off-solid.d.ts",
+      "default": "./icons/timer-off-solid.js"
+    },
+    "./timer-off-duo": {
+      "types": "./icons/timer-off-duo.d.ts",
+      "default": "./icons/timer-off-duo.js"
+    },
+    "./timer-off-duotone": {
+      "types": "./icons/timer-off-duotone.d.ts",
+      "default": "./icons/timer-off-duotone.js"
     },
     "./history-pause": {
       "types": "./icons/history-pause.d.ts",
@@ -19395,6 +19507,38 @@
     "./train-tunnel-duotone": {
       "types": "./icons/train-tunnel-duotone.d.ts",
       "default": "./icons/train-tunnel-duotone.js"
+    },
+    "./headlight": {
+      "types": "./icons/headlight.d.ts",
+      "default": "./icons/headlight.js"
+    },
+    "./headlight-solid": {
+      "types": "./icons/headlight-solid.d.ts",
+      "default": "./icons/headlight-solid.js"
+    },
+    "./headlight-duo": {
+      "types": "./icons/headlight-duo.d.ts",
+      "default": "./icons/headlight-duo.js"
+    },
+    "./headlight-duotone": {
+      "types": "./icons/headlight-duotone.d.ts",
+      "default": "./icons/headlight-duotone.js"
+    },
+    "./car-battery": {
+      "types": "./icons/car-battery.d.ts",
+      "default": "./icons/car-battery.js"
+    },
+    "./car-battery-solid": {
+      "types": "./icons/car-battery-solid.d.ts",
+      "default": "./icons/car-battery-solid.js"
+    },
+    "./car-battery-duo": {
+      "types": "./icons/car-battery-duo.d.ts",
+      "default": "./icons/car-battery-duo.js"
+    },
+    "./car-battery-duotone": {
+      "types": "./icons/car-battery-duotone.d.ts",
+      "default": "./icons/car-battery-duotone.js"
     },
     "./ambulance": {
       "types": "./icons/ambulance.d.ts",
@@ -25827,6 +25971,22 @@
     "./intercom-duotone": {
       "types": "./icons/intercom-duotone.d.ts",
       "default": "./icons/intercom-duotone.js"
+    },
+    "./house-alert": {
+      "types": "./icons/house-alert.d.ts",
+      "default": "./icons/house-alert.js"
+    },
+    "./house-alert-solid": {
+      "types": "./icons/house-alert-solid.d.ts",
+      "default": "./icons/house-alert-solid.js"
+    },
+    "./house-alert-duo": {
+      "types": "./icons/house-alert-duo.d.ts",
+      "default": "./icons/house-alert-duo.js"
+    },
+    "./house-alert-duotone": {
+      "types": "./icons/house-alert-duotone.d.ts",
+      "default": "./icons/house-alert-duotone.js"
     },
     "./hand": {
       "types": "./icons/hand.d.ts",

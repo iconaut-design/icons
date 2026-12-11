@@ -13,7 +13,7 @@
   <a href="https://www.figma.com/community/plugin/1654947060820411920"><img src="https://img.shields.io/badge/Figma-plugin-1D7FF1?logo=figma&logoColor=white&labelColor=1a1d23" alt="Figma plugin"></a>
 </p>
 
-1,799 free icons in **line, two-tone, duotone and fill**, drawn on one 24px grid, with a real
+1,809 free icons in **line, two-tone, duotone and fill**, drawn on one 24px grid, with a real
 drawing at every native size. MIT licensed, with zero dependencies.
 
 **[Browse them](https://iconaut.design/icons)** · [iconaut.design](https://iconaut.design) · for [React](#install),
@@ -283,11 +283,11 @@ fills it at 25% and strokes it on top; `duotone` has no stroke at all: a 25% fil
 same shape on top at full strength. That is also
 what makes them swap-safe in Figma: swapping a component keeps the colours you set on it.
 
-## 1,799 free, and the rest
+## 1,809 free, and the rest
 
-These 1,799 icons, in 28 categories, are free under MIT and stay that way — a
-category that shipped free never becomes paid. The library is 3,147 icons in
-61 categories; the other 1,348, in the 33 Pro packs, are not
+These 1,809 icons, in 28 categories, are free under MIT and stay that way — a
+category that shipped free never becomes paid. The library is 3,168 icons in
+61 categories; the other 1,359, in the 33 Pro packs, are not
 in this repository. They ship in the [Figma plugin](https://www.figma.com/community/plugin/1654947060820411920) and are licensed separately
 (see https://iconaut.design/terms).
 

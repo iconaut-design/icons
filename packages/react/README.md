@@ -1,6 +1,6 @@
 # iconaut-react
 
-1799 Iconaut icons as React components. One shape per icon; line, solid, two-tone and
+1809 Iconaut icons as React components. One shape per icon; line, solid, two-tone and
 duotone are derived from that same shape by the build, so the four styles can never drift apart —
 and neither can these components, which are generated from the very SVGs the Figma plugin
 inserts.
@@ -75,7 +75,7 @@ Everything is `currentColor`, so icons inherit whatever text colour is in scope.
 
 ## License
 
-MIT. These are the 1799 free Iconaut icons: use them in personal and commercial
+MIT. These are the 1809 free Iconaut icons: use them in personal and commercial
 work, modify them, ship them. The specialised Pro packs are not in this package and are
 licensed separately — see <https://iconaut.design/terms>.
 

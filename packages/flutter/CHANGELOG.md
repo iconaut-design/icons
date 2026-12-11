@@ -1,3 +1,8 @@
+## 2.6.0
+
+- 10 new free icons across Communication, Weather, Media, Time, Transport and Home, 1,809 free icons
+  in total, at the same version as iconaut-react. Nothing is renamed or removed.
+
 ## 2.5.0
 
 - First release of iconaut_flutter: the 1,799 free Iconaut icons in four styles, at the same

@@ -1,6 +1,6 @@
 {
   "name": "iconaut-vue",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "Iconaut icons as Vue components — one shape per icon, four styles, a real drawing at every native size.",
   "license": "MIT",
   "type": "module",

@@ -11918,6 +11918,25 @@
           "added": "2026-11-26"
         },
         {
+          "name": "phone-check",
+          "keywords": [
+            "phone verified",
+            "verified number",
+            "call confirmed",
+            "check handset",
+            "telephone",
+            "caller verified",
+            "contact confirmed"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
+        },
+        {
           "name": "phone-forwarded",
           "keywords": [
             "phone",
@@ -14520,6 +14539,72 @@
             "duotone"
           ],
           "added": "2026-06-30"
+        },
+        {
+          "name": "resolution-4k",
+          "keywords": [
+            "4k",
+            "ultra high definition",
+            "uhd",
+            "2160p",
+            "video quality",
+            "resolution",
+            "quality badge",
+            "streaming",
+            "export quality",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-12"
+        },
+        {
+          "name": "resolution-5k",
+          "keywords": [
+            "5k",
+            "5k display",
+            "2880p",
+            "5120 pixels",
+            "video quality",
+            "resolution",
+            "quality badge",
+            "streaming",
+            "export quality",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-12"
+        },
+        {
+          "name": "resolution-sd",
+          "keywords": [
+            "sd",
+            "standard definition",
+            "480p",
+            "576p",
+            "video quality",
+            "resolution",
+            "quality badge",
+            "streaming",
+            "export quality",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-12"
         },
         {
           "name": "rewind",
@@ -19495,6 +19580,46 @@
           "added": "2026-07-05"
         },
         {
+          "name": "moonrise",
+          "keywords": [
+            "rising moon",
+            "moon up",
+            "eastern horizon",
+            "crescent",
+            "lunar event",
+            "astronomy",
+            "night forecast",
+            "horizon"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
+        },
+        {
+          "name": "moonset",
+          "keywords": [
+            "setting moon",
+            "moon down",
+            "western horizon",
+            "crescent",
+            "lunar event",
+            "astronomy",
+            "night forecast",
+            "horizon"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
+        },
+        {
           "name": "rainbow",
           "keywords": [
             "weather",
@@ -21820,6 +21945,29 @@
             "duotone"
           ],
           "added": "2026-06-23"
+        },
+        {
+          "name": "timer-off",
+          "keywords": [
+            "stopwatch",
+            "countdown",
+            "time",
+            "duration",
+            "minutes",
+            "lap",
+            "race",
+            "timer disabled",
+            "stop timer",
+            "cancel countdown",
+            "no time limit"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
         },
         {
           "name": "watch",
@@ -25547,6 +25695,25 @@
           "added": "2026-07-02"
         },
         {
+          "name": "car-battery",
+          "keywords": [
+            "automotive battery",
+            "starter battery",
+            "alternator",
+            "vehicle electrical",
+            "battery terminals",
+            "charging system",
+            "under hood"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
+        },
+        {
           "name": "car-front",
           "keywords": [
             "vehicle",
@@ -25802,6 +25969,25 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "headlight",
+          "keywords": [
+            "vehicle light",
+            "headlamp control",
+            "high beam",
+            "dashboard indicator",
+            "headlights",
+            "car light",
+            "main beam"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
         },
         {
           "name": "high-speed-train",
@@ -33578,6 +33764,25 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "house-alert",
+          "keywords": [
+            "property alert",
+            "house warning",
+            "home alarm",
+            "building issue",
+            "residence",
+            "monitoring",
+            "attention"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-11"
         },
         {
           "name": "house-crack",
