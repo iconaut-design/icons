@@ -1,3 +1,7 @@
+## 2.7.0
+
+- Added 59 free icons. All existing names remain available.
+
 ## 2.6.0
 
 - 10 new free icons across Communication, Weather, Media, Time, Transport and Home, 1,809 free icons

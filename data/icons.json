@@ -475,6 +475,27 @@
           "added": "2026-04-21"
         },
         {
+          "name": "canvas-size",
+          "keywords": [
+            "resize artboard",
+            "dimensions",
+            "workspace",
+            "width",
+            "height",
+            "expand canvas",
+            "document setup",
+            "page setup",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "check",
           "keywords": [
             "tick",
@@ -1440,6 +1461,27 @@
           "added": "2026-07-14"
         },
         {
+          "name": "contrast-auto",
+          "keywords": [
+            "automatic contrast",
+            "adaptive display",
+            "auto adjust",
+            "light",
+            "dark",
+            "accessibility",
+            "color correction",
+            "photo edit",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "copyleft",
           "keywords": [
             "copyleft",
@@ -1598,6 +1640,47 @@
           "added": "2026-07-03"
         },
         {
+          "name": "crop-marks",
+          "keywords": [
+            "trim guides",
+            "printing",
+            "bleed",
+            "printer marks",
+            "prepress",
+            "cut lines",
+            "paper",
+            "registration"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "crop-outside",
+          "keywords": [
+            "excluded content",
+            "show overflow",
+            "unmask",
+            "reveal edges",
+            "off canvas",
+            "bleed area",
+            "hidden pixels",
+            "photo edit",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "crosshair",
           "keywords": [
             "target",
@@ -1637,6 +1720,28 @@
             "duotone"
           ],
           "added": "2026-11-26"
+        },
+        {
+          "name": "cursor-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "pointer",
+            "mouse",
+            "clicks",
+            "interaction",
+            "macro",
+            "user testing",
+            "session replay",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "download",
@@ -2811,6 +2916,26 @@
             "duotone"
           ],
           "added": "2026-11-29"
+        },
+        {
+          "name": "line-weight",
+          "keywords": [
+            "stroke width",
+            "thickness",
+            "pen size",
+            "line width",
+            "border weight",
+            "format",
+            "brush size",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "loader",
@@ -5116,6 +5241,27 @@
           "added": "2026-11-26"
         },
         {
+          "name": "vector-line",
+          "keywords": [
+            "draw segment",
+            "straight path",
+            "editable endpoints",
+            "path tool",
+            "anchor points",
+            "nodes",
+            "pen tool",
+            "connector",
+            "ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "vector-polygon",
           "keywords": [
             "vector",
@@ -5864,6 +6010,69 @@
           "added": "2026-07-14"
         },
         {
+          "name": "audio-to-image",
+          "keywords": [
+            "waveform",
+            "sound visualization",
+            "generate artwork",
+            "cover art",
+            "voice",
+            "sound to picture",
+            "photo",
+            "album art",
+            "ai"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "audio-to-music",
+          "keywords": [
+            "waveform",
+            "sound to song",
+            "hum to melody",
+            "compose",
+            "voice",
+            "remix",
+            "generate soundtrack",
+            "sample",
+            "ai"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "audio-to-video",
+          "keywords": [
+            "waveform",
+            "sound visualization",
+            "generate footage",
+            "music video",
+            "voice",
+            "sound to movie",
+            "clip",
+            "animation",
+            "ai"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "automation",
           "keywords": [
             "ai",
@@ -6447,6 +6656,27 @@
           "added": "2026-07-14"
         },
         {
+          "name": "text-to-music",
+          "keywords": [
+            "prompt",
+            "lyrics",
+            "generate song",
+            "compose",
+            "melody",
+            "soundtrack",
+            "written words",
+            "audio synthesis",
+            "ai"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "text-to-speech",
           "keywords": [
             "ai",
@@ -6873,6 +7103,27 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "user-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "guest",
+            "participant",
+            "presenter",
+            "person",
+            "speaker",
+            "interview",
+            "webcam"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "user-square",
@@ -10946,6 +11197,27 @@
           "added": "2026-11-26"
         },
         {
+          "name": "mail-user",
+          "keywords": [
+            "mail person",
+            "email",
+            "envelope",
+            "sender identity",
+            "from address",
+            "correspondent",
+            "message",
+            "shared inbox",
+            "contact"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "mail-x",
           "keywords": [
             "email",
@@ -12041,6 +12313,28 @@
           "added": "2026-07-29"
         },
         {
+          "name": "phone-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "call recording",
+            "telephone",
+            "conversation",
+            "handset",
+            "audio",
+            "interview",
+            "voice",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "reply",
           "keywords": [
             "respond",
@@ -12183,6 +12477,49 @@
           "added": "2026-05-12"
         },
         {
+          "name": "smartphone-lock",
+          "keywords": [
+            "mobile security",
+            "screen lock",
+            "passcode",
+            "device protection",
+            "cell phone",
+            "iphone",
+            "privacy",
+            "pin",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "smartphone-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "screen recorder",
+            "mobile",
+            "cell phone",
+            "iphone",
+            "android",
+            "app demo",
+            "screencast",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "sticker",
           "keywords": [
             "emoji sticker",
@@ -12221,6 +12558,28 @@
             "duotone"
           ],
           "added": "2026-05-12"
+        },
+        {
+          "name": "tablet-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "screen recorder",
+            "ipad",
+            "touchscreen",
+            "stylus",
+            "slate",
+            "screencast",
+            "drawing demo",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "video",
@@ -12262,6 +12621,27 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "voice-translate",
+          "keywords": [
+            "speech translation",
+            "spoken",
+            "interpreter",
+            "languages",
+            "conversation",
+            "multilingual",
+            "audio",
+            "live captions",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "voicemail",
@@ -12410,6 +12790,28 @@
             "duotone"
           ],
           "added": "2026-11-26"
+        },
+        {
+          "name": "app-window-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "screen recorder",
+            "application",
+            "browser",
+            "screencast",
+            "single window",
+            "desktop",
+            "demo",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "battery",
@@ -12630,6 +13032,28 @@
           "added": "2026-06-30"
         },
         {
+          "name": "camera-check",
+          "keywords": [
+            "photo",
+            "snapshot",
+            "lens",
+            "ready",
+            "confirmed",
+            "verified",
+            "connected",
+            "capture complete",
+            "photo approved",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "camera-off",
           "keywords": [
             "photo",
@@ -12652,6 +13076,48 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "camera-plus",
+          "keywords": [
+            "photo",
+            "snapshot",
+            "lens",
+            "add camera",
+            "new capture",
+            "take photo",
+            "attach picture",
+            "connect device",
+            "insert photo"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "camera-x",
+          "keywords": [
+            "photo",
+            "snapshot",
+            "lens",
+            "camera error",
+            "unavailable",
+            "failed",
+            "remove device",
+            "permission denied",
+            "cancel capture"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "cassette",
@@ -13383,6 +13849,46 @@
           "added": "2026-06-30"
         },
         {
+          "name": "image-alert",
+          "keywords": [
+            "picture warning",
+            "photo issue",
+            "missing media",
+            "failed upload",
+            "gallery",
+            "broken link",
+            "attention",
+            "unavailable"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "image-alt-text",
+          "keywords": [
+            "alternative text",
+            "photo description",
+            "accessibility",
+            "screen reader",
+            "picture caption",
+            "a11y",
+            "gallery",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "image-check",
           "keywords": [
             "photo approved",
@@ -13401,6 +13907,25 @@
             "duotone"
           ],
           "added": "2026-10-12"
+        },
+        {
+          "name": "image-lock",
+          "keywords": [
+            "private photo",
+            "protect picture",
+            "locked gallery",
+            "hidden album",
+            "restricted media",
+            "permissions",
+            "secure"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "image-minus",
@@ -13521,6 +14046,26 @@
           "added": "2026-06-30"
         },
         {
+          "name": "landscape",
+          "keywords": [
+            "horizontal framing",
+            "wide photo",
+            "person",
+            "widescreen",
+            "camera orientation",
+            "aspect ratio",
+            "horizontal portrait",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "laptop",
           "keywords": [
             "computer",
@@ -13556,6 +14101,28 @@
             "duotone"
           ],
           "added": "2026-11-29"
+        },
+        {
+          "name": "laptop-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "screen recorder",
+            "notebook",
+            "computer",
+            "macbook",
+            "screencast",
+            "desktop",
+            "tutorial",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "low-bandwidth",
@@ -14270,6 +14837,28 @@
           "added": "2026-10-19"
         },
         {
+          "name": "play-story",
+          "keywords": [
+            "stories",
+            "status",
+            "highlights",
+            "social media",
+            "sequence",
+            "watch",
+            "video",
+            "clips",
+            "progress",
+            "profile"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "playlist",
           "keywords": [
             "music",
@@ -14398,6 +14987,27 @@
           "added": "2026-11-26"
         },
         {
+          "name": "portrait",
+          "keywords": [
+            "vertical framing",
+            "tall",
+            "upright photo",
+            "person",
+            "headshot",
+            "camera orientation",
+            "aspect ratio",
+            "profile picture",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "printer",
           "keywords": [
             "print",
@@ -14502,6 +15112,73 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "reduce-motion",
+          "keywords": [
+            "accessibility",
+            "a11y",
+            "less animation",
+            "slow down",
+            "motion sensitivity",
+            "limit transitions",
+            "ease",
+            "preferences",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "reframe",
+          "keywords": [
+            "change aspect ratio",
+            "auto crop",
+            "video editing",
+            "footage",
+            "convert orientation",
+            "camera framing",
+            "landscape",
+            "wide",
+            "widescreen",
+            "16:9",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "reframe-vertical",
+          "keywords": [
+            "change aspect ratio",
+            "auto crop",
+            "video editing",
+            "footage",
+            "convert orientation",
+            "camera framing",
+            "portrait",
+            "tall",
+            "reels",
+            "9:16",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "remote",
@@ -15069,6 +15746,27 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "video-user",
+          "keywords": [
+            "presenter",
+            "person",
+            "webcam",
+            "picture in picture",
+            "camera overlay",
+            "speaker view",
+            "video call",
+            "guest",
+            "media"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "vinyl",
@@ -16592,6 +17290,27 @@
           "added": "2026-07-05"
         },
         {
+          "name": "file-share-off",
+          "keywords": [
+            "document share off",
+            "unshare",
+            "revoke access",
+            "disable sharing",
+            "stop sharing",
+            "private",
+            "permissions",
+            "page",
+            "restricted"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "file-signature",
           "keywords": [
             "signed document",
@@ -16647,6 +17366,26 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "file-stack-share",
+          "keywords": [
+            "document share stack",
+            "batch",
+            "multiple files",
+            "distribute",
+            "send",
+            "selected pages",
+            "sharing",
+            "collaboration"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "file-star",
@@ -17244,6 +17983,28 @@
           "added": "2026-05-26"
         },
         {
+          "name": "folder-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "recordings",
+            "directory",
+            "save location",
+            "output",
+            "destination",
+            "storage",
+            "video files",
+            "archive"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "folder-search",
           "keywords": [
             "directory",
@@ -17536,6 +18297,102 @@
             "duotone"
           ],
           "added": "2026-07-05"
+        },
+        {
+          "name": "print-landscape-long",
+          "keywords": [
+            "long edge",
+            "flip on long edge",
+            "duplex printing",
+            "double sided",
+            "two sided",
+            "printer settings",
+            "paper",
+            "page setup",
+            "binding rings",
+            "top binding",
+            "calendar pages",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "print-landscape-short",
+          "keywords": [
+            "short edge",
+            "flip on short edge",
+            "duplex printing",
+            "double sided",
+            "two sided",
+            "printer settings",
+            "paper",
+            "page setup",
+            "binding rings",
+            "side binding",
+            "slide deck",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "print-portrait-long",
+          "keywords": [
+            "long edge",
+            "flip on long edge",
+            "duplex printing",
+            "double sided",
+            "two sided",
+            "printer settings",
+            "paper",
+            "page setup",
+            "binding rings",
+            "side binding",
+            "booklet",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "print-portrait-short",
+          "keywords": [
+            "short edge",
+            "flip on short edge",
+            "duplex printing",
+            "double sided",
+            "two sided",
+            "printer settings",
+            "paper",
+            "page setup",
+            "binding rings",
+            "top binding",
+            "notepad",
+            "file"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "save",
@@ -21707,6 +22564,27 @@
           "added": "2026-11-26"
         },
         {
+          "name": "calendar-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "scheduled recording",
+            "event",
+            "agenda",
+            "date",
+            "meeting",
+            "appointment",
+            "planner"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "calendar-search",
           "keywords": [
             "date",
@@ -21827,6 +22705,50 @@
           "added": "2026-06-23"
         },
         {
+          "name": "clock-fast",
+          "keywords": [
+            "accelerate",
+            "speed up",
+            "time lapse",
+            "simulation speed",
+            "time warp",
+            "quick",
+            "fast forward",
+            "timer"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "conjunction",
+          "keywords": [
+            "astrology",
+            "astronomy",
+            "natal chart",
+            "horoscope",
+            "ephemeris",
+            "zodiac",
+            "☌",
+            "aspect",
+            "alignment",
+            "zero degrees",
+            "planetary transit",
+            "time"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "history",
           "keywords": [
             "recent",
@@ -21926,6 +22848,55 @@
             "duotone"
           ],
           "added": "2026-06-23"
+        },
+        {
+          "name": "lunar-node",
+          "keywords": [
+            "astrology",
+            "astronomy",
+            "natal chart",
+            "horoscope",
+            "ephemeris",
+            "zodiac",
+            "☊",
+            "ascending node",
+            "north node",
+            "moon orbit",
+            "ecliptic",
+            "rahu",
+            "time"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "opposition",
+          "keywords": [
+            "astrology",
+            "astronomy",
+            "natal chart",
+            "horoscope",
+            "ephemeris",
+            "zodiac",
+            "☍",
+            "aspect",
+            "opposite",
+            "half turn",
+            "180 degrees",
+            "time"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "timer",
@@ -25988,6 +26959,50 @@
             "duotone"
           ],
           "added": "2026-12-11"
+        },
+        {
+          "name": "headlight-low",
+          "keywords": [
+            "low beam",
+            "beam-low",
+            "headlights",
+            "vehicle lights",
+            "car light",
+            "headlamp control",
+            "dashboard indicator",
+            "dipped beam",
+            "passing lights",
+            "near field"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
+          "name": "headlight-mid",
+          "keywords": [
+            "mid beam",
+            "beam-mid",
+            "headlights",
+            "vehicle lights",
+            "car light",
+            "headlamp control",
+            "dashboard indicator",
+            "medium beam",
+            "intermediate range",
+            "middle setting"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "high-speed-train",
@@ -32129,6 +33144,33 @@
           "added": "2026-11-26"
         },
         {
+          "name": "chess-queen-off",
+          "keywords": [
+            "chess",
+            "piece",
+            "strategy",
+            "board game",
+            "queen",
+            "crown",
+            "most powerful",
+            "royal",
+            "unavailable",
+            "disabled",
+            "no queen",
+            "captured",
+            "remove queen",
+            "puzzle",
+            "slash"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "chess-rook",
           "keywords": [
             "chess",
@@ -35084,6 +36126,26 @@
           "added": "2026-07-14"
         },
         {
+          "name": "haptic-feedback-hand",
+          "keywords": [
+            "tactile",
+            "vibrate",
+            "vibration",
+            "touchscreen",
+            "finger",
+            "tap",
+            "buzz",
+            "response"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "point-down",
           "keywords": [
             "finger",
@@ -35187,6 +36249,27 @@
             "duotone"
           ],
           "added": "2026-07-14"
+        },
+        {
+          "name": "two-finger-hold",
+          "keywords": [
+            "multi touch",
+            "touch double 2 hold",
+            "long press",
+            "touchscreen",
+            "trackpad",
+            "fingers",
+            "press and hold",
+            "two contacts",
+            "hand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         }
       ]
     },
@@ -35194,6 +36277,29 @@
       "id": "security",
       "label": "Security",
       "icons": [
+        {
+          "name": "combination-lock",
+          "keywords": [
+            "padlock",
+            "rotary dial",
+            "dial lock",
+            "locker",
+            "code lock",
+            "passcode",
+            "combination padlock",
+            "keyless",
+            "luggage lock",
+            "gym locker",
+            "security"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
         {
           "name": "eye-off",
           "keywords": [
@@ -36243,6 +37349,26 @@
           "added": "2026-07-02"
         },
         {
+          "name": "code-playhead",
+          "keywords": [
+            "animation timeline",
+            "scrub",
+            "seek",
+            "current frame",
+            "playback position",
+            "keyframes",
+            "script",
+            "time cursor"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "code-xml",
           "keywords": [
             "code",
@@ -36985,6 +38111,29 @@
           "added": "2026-11-26"
         },
         {
+          "name": "self-hosting",
+          "keywords": [
+            "self hosted",
+            "selfhosted",
+            "selfhost",
+            "home server",
+            "homelab",
+            "on premises",
+            "private cloud",
+            "local deployment",
+            "server rack",
+            "infrastructure",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "sitemap",
           "keywords": [
             "site map",
@@ -37065,6 +38214,28 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "terminal-record",
+          "keywords": [
+            "recording",
+            "capture",
+            "shell session",
+            "console",
+            "command line",
+            "prompt",
+            "asciinema",
+            "cli",
+            "screencast",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "variable",
@@ -37172,6 +38343,26 @@
             "duotone"
           ],
           "added": "2026-12-10"
+        },
+        {
+          "name": "arch-linux",
+          "keywords": [
+            "archlinux",
+            "pacman",
+            "aur",
+            "rolling release",
+            "linux distribution",
+            "operating system",
+            "distro",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "behance",
@@ -37328,6 +38519,26 @@
             "duotone"
           ],
           "added": "2026-12-10"
+        },
+        {
+          "name": "fedora",
+          "keywords": [
+            "fedora project",
+            "fedora workstation",
+            "fedora server",
+            "linux distribution",
+            "rpm",
+            "dnf",
+            "silverblue",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "firefox",
@@ -37568,6 +38779,26 @@
           "added": "2026-12-10"
         },
         {
+          "name": "kali-linux",
+          "keywords": [
+            "offsec",
+            "linux distribution",
+            "dragon",
+            "operating system",
+            "debian based",
+            "digital forensics",
+            "cybersecurity",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
+        },
+        {
           "name": "kubernetes",
           "keywords": [
             "k8s",
@@ -37605,6 +38836,26 @@
             "duotone"
           ],
           "added": "2026-12-10"
+        },
+        {
+          "name": "linux-mint",
+          "keywords": [
+            "linuxmint",
+            "cinnamon desktop",
+            "mate desktop",
+            "xfce",
+            "lmde",
+            "linux distribution",
+            "operating system",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "mastercard",
@@ -37762,6 +39013,26 @@
             "duotone"
           ],
           "added": "2026-12-10"
+        },
+        {
+          "name": "nginx",
+          "keywords": [
+            "engine x",
+            "web server",
+            "reverse proxy",
+            "load balancer",
+            "nginx plus",
+            "http server",
+            "ingress controller",
+            "brand"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-15"
         },
         {
           "name": "nodejs",
