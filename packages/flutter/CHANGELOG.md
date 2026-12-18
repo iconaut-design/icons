@@ -1,3 +1,7 @@
+## 2.8.0
+
+- Added 25 free icons for a total of 1,893. All existing names remain available.
+
 ## 2.7.0
 
 - Added 59 free icons. All existing names remain available.

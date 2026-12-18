@@ -1,7 +1,7 @@
 # iconaut_flutter
 
-1,868 Iconaut icons for Flutter in **line, solid, two-tone and duotone**
-(7,472 in all). One shape per icon; the four styles are derived from that same shape by the build,
+1,893 Iconaut icons for Flutter in **line, solid, two-tone and duotone**
+(7,572 in all). One shape per icon; the four styles are derived from that same shape by the build,
 so they can never drift apart. Neither can this package: it is generated from the very SVGs the
 Figma plugin inserts.
 
@@ -45,7 +45,7 @@ Unused icons are tree-shaken out of release builds.
 
 ## License
 
-MIT. These are the 1,868 free Iconaut icons: use them in personal and commercial work,
+MIT. These are the 1,893 free Iconaut icons: use them in personal and commercial work,
 modify them, ship them. The specialised Pro packs are not in this package and are licensed
 separately. See <https://iconaut.design/terms>.
 

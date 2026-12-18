@@ -6266,6 +6266,29 @@
           "added": "2026-11-26"
         },
         {
+          "name": "computer-use-scan",
+          "keywords": [
+            "ai agent",
+            "scan cursor",
+            "target control",
+            "mouse pointer",
+            "select element",
+            "screen action",
+            "interface",
+            "automation",
+            "click",
+            "locate button",
+            "target ui"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "expand-sparkles",
           "keywords": [
             "ai",
@@ -6571,6 +6594,28 @@
           "added": "2026-11-25"
         },
         {
+          "name": "screen-awareness",
+          "keywords": [
+            "screen context",
+            "observe window",
+            "on screen",
+            "read display",
+            "ai assistant",
+            "view content",
+            "computer vision",
+            "window eye",
+            "preview window",
+            "context sharing"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "shuffle-sparkles",
           "keywords": [
             "ai",
@@ -6612,6 +6657,35 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "sparkle-off",
+          "keywords": [
+            "ai",
+            "magic",
+            "star",
+            "shine",
+            "generate",
+            "assistant",
+            "new",
+            "special",
+            "glint",
+            "disabled",
+            "slash",
+            "disabled AI",
+            "ai off",
+            "no magic",
+            "stop generating",
+            "disable assistant",
+            "enhancement disabled"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
         },
         {
           "name": "sparkles",
@@ -12106,6 +12180,29 @@
           "added": "2026-05-12"
         },
         {
+          "name": "mic-alert",
+          "keywords": [
+            "microphone warning",
+            "mic error",
+            "audio input",
+            "recording fault",
+            "microphone error",
+            "capture failed",
+            "voice",
+            "sound problem",
+            "input issue",
+            "permission required",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "mic-off",
           "keywords": [
             "mute microphone",
@@ -12376,6 +12473,29 @@
           "added": "2026-11-19"
         },
         {
+          "name": "room-voice-isolation",
+          "keywords": [
+            "meeting room",
+            "conference call",
+            "group audio",
+            "microphone",
+            "speech enhancement",
+            "background noise",
+            "noise suppression",
+            "echo cancellation",
+            "multiple speakers",
+            "filter",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "screen-share",
           "keywords": [
             "share screen",
@@ -12621,6 +12741,29 @@
             "duotone"
           ],
           "added": "2026-07-02"
+        },
+        {
+          "name": "voice-isolation",
+          "keywords": [
+            "single speaker",
+            "background noise",
+            "noise suppression",
+            "microphone",
+            "speech enhancement",
+            "focus",
+            "personal audio",
+            "video call",
+            "noise cancellation",
+            "filter",
+            "communication"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
         },
         {
           "name": "voice-translate",
@@ -17611,6 +17754,28 @@
           "added": "2026-07-02"
         },
         {
+          "name": "folder-box",
+          "keywords": [
+            "3d assets",
+            "3d models",
+            "directory",
+            "cube",
+            "object library",
+            "mesh files",
+            "resources",
+            "project files",
+            "geometry",
+            "materials"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "folder-check",
           "keywords": [
             "directory",
@@ -19119,6 +19284,38 @@
           "added": "2026-07-02"
         },
         {
+          "name": "circle-dollar-sign-off",
+          "keywords": [
+            "money",
+            "currency",
+            "usd",
+            "price",
+            "cost",
+            "coin",
+            "payment",
+            "finance",
+            "circle",
+            "round",
+            "cash",
+            "dollar circle off",
+            "unavailable funds",
+            "blocked balance",
+            "payment disabled",
+            "insufficient funds",
+            "no money",
+            "frozen account",
+            "cashless",
+            "non monetary"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "clothes-button",
           "keywords": [
             "button",
@@ -19693,6 +19890,27 @@
           "added": "2026-11-26"
         },
         {
+          "name": "shopping-bag-clock",
+          "keywords": [
+            "pending orders",
+            "processing",
+            "awaiting payment",
+            "order status",
+            "purchase",
+            "checkout",
+            "retail",
+            "preorder",
+            "delivery time"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "shopping-basket",
           "keywords": [
             "cart",
@@ -19811,6 +20029,33 @@
             "duotone"
           ],
           "added": "2026-06-02"
+        },
+        {
+          "name": "wallet-off",
+          "keywords": [
+            "money",
+            "cash",
+            "billfold",
+            "purse",
+            "payment",
+            "finance",
+            "pocket",
+            "disabled",
+            "slash",
+            "unavailable wallet",
+            "wallet disabled",
+            "payments paused",
+            "frozen account",
+            "no cash",
+            "blocked payment"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
         },
         {
           "name": "weight",
@@ -20768,6 +21013,50 @@
           "added": "2026-06-09"
         },
         {
+          "name": "tide-falling",
+          "keywords": [
+            "outgoing tide",
+            "ebb tide",
+            "lower water",
+            "sea level down",
+            "ocean",
+            "coast",
+            "marine forecast",
+            "waves",
+            "tidal flow",
+            "water level"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "tide-rising",
+          "keywords": [
+            "incoming tide",
+            "flood tide",
+            "higher water",
+            "sea level up",
+            "ocean",
+            "coast",
+            "marine forecast",
+            "waves",
+            "tidal flow",
+            "water level"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "tornado",
           "keywords": [
             "weather",
@@ -21428,6 +21717,28 @@
           "added": "2026-06-16"
         },
         {
+          "name": "filter-check",
+          "keywords": [
+            "applied filters",
+            "active filter",
+            "funnel check",
+            "criteria",
+            "refine results",
+            "selection",
+            "confirm",
+            "narrow results",
+            "filter enabled",
+            "chart"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "filter-off",
           "keywords": [
             "clear filter",
@@ -22026,6 +22337,28 @@
             "duotone"
           ],
           "added": "2026-06-16"
+        },
+        {
+          "name": "table-dictionary",
+          "keywords": [
+            "data dictionary",
+            "data definitions",
+            "schema",
+            "field descriptions",
+            "metadata",
+            "glossary",
+            "database",
+            "columns",
+            "spreadsheet",
+            "reference book"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
         },
         {
           "name": "tally",
@@ -24707,6 +25040,52 @@
             "duotone"
           ],
           "added": "2026-10-19"
+        },
+        {
+          "name": "decimal-decrease",
+          "keywords": [
+            "fewer decimal places",
+            "decrease precision",
+            "remove digits",
+            "hide decimals",
+            "number format",
+            "spreadsheet",
+            "cells",
+            "rounding",
+            "minus",
+            "less precision",
+            "text"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "decimal-increase",
+          "keywords": [
+            "more decimal places",
+            "increase precision",
+            "add digits",
+            "show decimals",
+            "number format",
+            "spreadsheet",
+            "cells",
+            "fractional digits",
+            "plus",
+            "trailing zero",
+            "text"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
         },
         {
           "name": "divide",
@@ -35706,6 +36085,52 @@
           "added": "2026-07-05"
         },
         {
+          "name": "stairs-down",
+          "keywords": [
+            "downstairs",
+            "staircase",
+            "descend",
+            "steps",
+            "lower floor",
+            "indoor navigation",
+            "wayfinding",
+            "lower level",
+            "arrow",
+            "basement",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "stairs-up",
+          "keywords": [
+            "upstairs",
+            "staircase",
+            "ascend",
+            "steps",
+            "climb",
+            "higher floor",
+            "indoor navigation",
+            "wayfinding",
+            "upper level",
+            "arrow",
+            "home"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "stool",
           "keywords": [
             "seat",
@@ -37330,6 +37755,152 @@
           "added": "2026-07-02"
         },
         {
+          "name": "circuit-breaker",
+          "keywords": [
+            "electrical",
+            "electronics",
+            "schematic",
+            "wiring diagram",
+            "component",
+            "trip switch",
+            "overload protection",
+            "disconnect",
+            "automatic switch",
+            "overcurrent",
+            "mcb",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "circuit-fuse",
+          "keywords": [
+            "electrical",
+            "electronics",
+            "schematic",
+            "wiring diagram",
+            "component",
+            "overcurrent",
+            "protection",
+            "fuse link",
+            "cartridge",
+            "safety",
+            "current limiter",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "circuit-junction",
+          "keywords": [
+            "electrical",
+            "electronics",
+            "schematic",
+            "wiring diagram",
+            "conductors",
+            "node",
+            "connected wires",
+            "joined",
+            "splice",
+            "four way",
+            "connection dot",
+            "net",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "circuit-led",
+          "keywords": [
+            "electrical",
+            "electronics",
+            "schematic",
+            "wiring diagram",
+            "component",
+            "light emitting diode",
+            "indicator",
+            "anode",
+            "cathode",
+            "emitter",
+            "semiconductor",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "circuit-relay",
+          "keywords": [
+            "electrical",
+            "electronics",
+            "schematic",
+            "wiring diagram",
+            "component",
+            "electromagnet",
+            "coil",
+            "contacts",
+            "normally open",
+            "switch",
+            "contactor",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
+          "name": "circuit-wire-crossing",
+          "keywords": [
+            "electrical",
+            "electronics",
+            "schematic",
+            "wiring diagram",
+            "conductors",
+            "unconnected wires",
+            "wire jump",
+            "bridge",
+            "line hop",
+            "crossover",
+            "no connection",
+            "insulated",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
+        },
+        {
           "name": "code",
           "keywords": [
             "programming",
@@ -37711,6 +38282,35 @@
             "duotone"
           ],
           "added": "2026-11-26"
+        },
+        {
+          "name": "git-branch-off",
+          "keywords": [
+            "git",
+            "version",
+            "branch",
+            "merge",
+            "fork",
+            "vcs",
+            "repository",
+            "commit",
+            "disabled",
+            "slash",
+            "branching disabled",
+            "no branches",
+            "branch unavailable",
+            "read only",
+            "protected branch",
+            "version control",
+            "code"
+          ],
+          "styles": [
+            "line",
+            "solid",
+            "duo",
+            "duotone"
+          ],
+          "added": "2026-12-18"
         },
         {
           "name": "git-commit",

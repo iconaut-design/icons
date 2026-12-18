@@ -1,6 +1,6 @@
 # iconaut-react
 
-1868 Iconaut icons as React components. One shape per icon; line, solid, two-tone and
+1893 Iconaut icons as React components. One shape per icon; line, solid, two-tone and
 duotone are derived from that same shape by the build, so the four styles can never drift apart —
 and neither can these components, which are generated from the very SVGs the Figma plugin
 inserts.
@@ -35,7 +35,7 @@ import { ChevronDownIcon } from "iconaut-react/shadcn";
 Or add single icons as source files from the registry:
 
 ```bash
-npx shadcn@latest add https://iconaut.design/r/rocket.json
+npx shadcn@latest add https://www.iconaut.design/r/rocket.json
 ```
 
 ## A real drawing at every size
@@ -75,7 +75,7 @@ Everything is `currentColor`, so icons inherit whatever text colour is in scope.
 
 ## License
 
-MIT. These are the 1868 free Iconaut icons: use them in personal and commercial
+MIT. These are the 1893 free Iconaut icons: use them in personal and commercial
 work, modify them, ship them. The specialised Pro packs are not in this package and are
 licensed separately — see <https://iconaut.design/terms>.
 

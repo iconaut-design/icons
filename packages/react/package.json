@@ -1,6 +1,6 @@
 {
   "name": "iconaut-react",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "description": "Iconaut icons as React components — one shape per icon, four styles, a real drawing at every native size.",
   "license": "MIT",
   "type": "module",
@@ -4772,6 +4772,38 @@
       "types": "./icons/robot-network-duotone.d.ts",
       "default": "./icons/robot-network-duotone.js"
     },
+    "./computer-use-scan": {
+      "types": "./icons/computer-use-scan.d.ts",
+      "default": "./icons/computer-use-scan.js"
+    },
+    "./computer-use-scan-solid": {
+      "types": "./icons/computer-use-scan-solid.d.ts",
+      "default": "./icons/computer-use-scan-solid.js"
+    },
+    "./computer-use-scan-duo": {
+      "types": "./icons/computer-use-scan-duo.d.ts",
+      "default": "./icons/computer-use-scan-duo.js"
+    },
+    "./computer-use-scan-duotone": {
+      "types": "./icons/computer-use-scan-duotone.d.ts",
+      "default": "./icons/computer-use-scan-duotone.js"
+    },
+    "./screen-awareness": {
+      "types": "./icons/screen-awareness.d.ts",
+      "default": "./icons/screen-awareness.js"
+    },
+    "./screen-awareness-solid": {
+      "types": "./icons/screen-awareness-solid.d.ts",
+      "default": "./icons/screen-awareness-solid.js"
+    },
+    "./screen-awareness-duo": {
+      "types": "./icons/screen-awareness-duo.d.ts",
+      "default": "./icons/screen-awareness-duo.js"
+    },
+    "./screen-awareness-duotone": {
+      "types": "./icons/screen-awareness-duotone.d.ts",
+      "default": "./icons/screen-awareness-duotone.js"
+    },
     "./text-to-music": {
       "types": "./icons/text-to-music.d.ts",
       "default": "./icons/text-to-music.js"
@@ -4963,6 +4995,22 @@
     "./map-pin-sparkles-duotone": {
       "types": "./icons/map-pin-sparkles-duotone.d.ts",
       "default": "./icons/map-pin-sparkles-duotone.js"
+    },
+    "./sparkle-off": {
+      "types": "./icons/sparkle-off.d.ts",
+      "default": "./icons/sparkle-off.js"
+    },
+    "./sparkle-off-solid": {
+      "types": "./icons/sparkle-off-solid.d.ts",
+      "default": "./icons/sparkle-off-solid.js"
+    },
+    "./sparkle-off-duo": {
+      "types": "./icons/sparkle-off-duo.d.ts",
+      "default": "./icons/sparkle-off-duo.js"
+    },
+    "./sparkle-off-duotone": {
+      "types": "./icons/sparkle-off-duotone.d.ts",
+      "default": "./icons/sparkle-off-duotone.js"
     },
     "./user": {
       "types": "./icons/user.d.ts",
@@ -7732,6 +7780,38 @@
       "types": "./icons/share-duotone.d.ts",
       "default": "./icons/share-duotone.js"
     },
+    "./voice-isolation": {
+      "types": "./icons/voice-isolation.d.ts",
+      "default": "./icons/voice-isolation.js"
+    },
+    "./voice-isolation-solid": {
+      "types": "./icons/voice-isolation-solid.d.ts",
+      "default": "./icons/voice-isolation-solid.js"
+    },
+    "./voice-isolation-duo": {
+      "types": "./icons/voice-isolation-duo.d.ts",
+      "default": "./icons/voice-isolation-duo.js"
+    },
+    "./voice-isolation-duotone": {
+      "types": "./icons/voice-isolation-duotone.d.ts",
+      "default": "./icons/voice-isolation-duotone.js"
+    },
+    "./room-voice-isolation": {
+      "types": "./icons/room-voice-isolation.d.ts",
+      "default": "./icons/room-voice-isolation.js"
+    },
+    "./room-voice-isolation-solid": {
+      "types": "./icons/room-voice-isolation-solid.d.ts",
+      "default": "./icons/room-voice-isolation-solid.js"
+    },
+    "./room-voice-isolation-duo": {
+      "types": "./icons/room-voice-isolation-duo.d.ts",
+      "default": "./icons/room-voice-isolation-duo.js"
+    },
+    "./room-voice-isolation-duotone": {
+      "types": "./icons/room-voice-isolation-duotone.d.ts",
+      "default": "./icons/room-voice-isolation-duotone.js"
+    },
     "./mail-open": {
       "types": "./icons/mail-open.d.ts",
       "default": "./icons/mail-open.js"
@@ -8723,6 +8803,22 @@
     "./mic-off-duotone": {
       "types": "./icons/mic-off-duotone.d.ts",
       "default": "./icons/mic-off-duotone.js"
+    },
+    "./mic-alert": {
+      "types": "./icons/mic-alert.d.ts",
+      "default": "./icons/mic-alert.js"
+    },
+    "./mic-alert-solid": {
+      "types": "./icons/mic-alert-solid.d.ts",
+      "default": "./icons/mic-alert-solid.js"
+    },
+    "./mic-alert-duo": {
+      "types": "./icons/mic-alert-duo.d.ts",
+      "default": "./icons/mic-alert-duo.js"
+    },
+    "./mic-alert-duotone": {
+      "types": "./icons/mic-alert-duotone.d.ts",
+      "default": "./icons/mic-alert-duotone.js"
     },
     "./smartphone-lock": {
       "types": "./icons/smartphone-lock.d.ts",
@@ -13284,6 +13380,22 @@
       "types": "./icons/folder-record-duotone.d.ts",
       "default": "./icons/folder-record-duotone.js"
     },
+    "./folder-box": {
+      "types": "./icons/folder-box.d.ts",
+      "default": "./icons/folder-box.js"
+    },
+    "./folder-box-solid": {
+      "types": "./icons/folder-box-solid.d.ts",
+      "default": "./icons/folder-box-solid.js"
+    },
+    "./folder-box-duo": {
+      "types": "./icons/folder-box-duo.d.ts",
+      "default": "./icons/folder-box-duo.js"
+    },
+    "./folder-box-duotone": {
+      "types": "./icons/folder-box-duotone.d.ts",
+      "default": "./icons/folder-box-duotone.js"
+    },
     "./file-share-off": {
       "types": "./icons/file-share-off.d.ts",
       "default": "./icons/file-share-off.js"
@@ -13620,6 +13732,22 @@
       "types": "./icons/yen-duotone.d.ts",
       "default": "./icons/yen-duotone.js"
     },
+    "./shopping-bag-clock": {
+      "types": "./icons/shopping-bag-clock.d.ts",
+      "default": "./icons/shopping-bag-clock.js"
+    },
+    "./shopping-bag-clock-solid": {
+      "types": "./icons/shopping-bag-clock-solid.d.ts",
+      "default": "./icons/shopping-bag-clock-solid.js"
+    },
+    "./shopping-bag-clock-duo": {
+      "types": "./icons/shopping-bag-clock-duo.d.ts",
+      "default": "./icons/shopping-bag-clock-duo.js"
+    },
+    "./shopping-bag-clock-duotone": {
+      "types": "./icons/shopping-bag-clock-duotone.d.ts",
+      "default": "./icons/shopping-bag-clock-duotone.js"
+    },
     "./banknote": {
       "types": "./icons/banknote.d.ts",
       "default": "./icons/banknote.js"
@@ -13779,6 +13907,22 @@
     "./receipt-percent-duotone": {
       "types": "./icons/receipt-percent-duotone.d.ts",
       "default": "./icons/receipt-percent-duotone.js"
+    },
+    "./circle-dollar-sign-off": {
+      "types": "./icons/circle-dollar-sign-off.d.ts",
+      "default": "./icons/circle-dollar-sign-off.js"
+    },
+    "./circle-dollar-sign-off-solid": {
+      "types": "./icons/circle-dollar-sign-off-solid.d.ts",
+      "default": "./icons/circle-dollar-sign-off-solid.js"
+    },
+    "./circle-dollar-sign-off-duo": {
+      "types": "./icons/circle-dollar-sign-off-duo.d.ts",
+      "default": "./icons/circle-dollar-sign-off-duo.js"
+    },
+    "./circle-dollar-sign-off-duotone": {
+      "types": "./icons/circle-dollar-sign-off-duotone.d.ts",
+      "default": "./icons/circle-dollar-sign-off-duotone.js"
     },
     "./shopping-basket": {
       "types": "./icons/shopping-basket.d.ts",
@@ -14387,6 +14531,22 @@
     "./briefcase-off-duotone": {
       "types": "./icons/briefcase-off-duotone.d.ts",
       "default": "./icons/briefcase-off-duotone.js"
+    },
+    "./wallet-off": {
+      "types": "./icons/wallet-off.d.ts",
+      "default": "./icons/wallet-off.js"
+    },
+    "./wallet-off-solid": {
+      "types": "./icons/wallet-off-solid.d.ts",
+      "default": "./icons/wallet-off-solid.js"
+    },
+    "./wallet-off-duo": {
+      "types": "./icons/wallet-off-duo.d.ts",
+      "default": "./icons/wallet-off-duo.js"
+    },
+    "./wallet-off-duotone": {
+      "types": "./icons/wallet-off-duotone.d.ts",
+      "default": "./icons/wallet-off-duotone.js"
     },
     "./sun": {
       "types": "./icons/sun.d.ts",
@@ -15139,6 +15299,38 @@
     "./sun-snow-duotone": {
       "types": "./icons/sun-snow-duotone.d.ts",
       "default": "./icons/sun-snow-duotone.js"
+    },
+    "./tide-rising": {
+      "types": "./icons/tide-rising.d.ts",
+      "default": "./icons/tide-rising.js"
+    },
+    "./tide-rising-solid": {
+      "types": "./icons/tide-rising-solid.d.ts",
+      "default": "./icons/tide-rising-solid.js"
+    },
+    "./tide-rising-duo": {
+      "types": "./icons/tide-rising-duo.d.ts",
+      "default": "./icons/tide-rising-duo.js"
+    },
+    "./tide-rising-duotone": {
+      "types": "./icons/tide-rising-duotone.d.ts",
+      "default": "./icons/tide-rising-duotone.js"
+    },
+    "./tide-falling": {
+      "types": "./icons/tide-falling.d.ts",
+      "default": "./icons/tide-falling.js"
+    },
+    "./tide-falling-solid": {
+      "types": "./icons/tide-falling-solid.d.ts",
+      "default": "./icons/tide-falling-solid.js"
+    },
+    "./tide-falling-duo": {
+      "types": "./icons/tide-falling-duo.d.ts",
+      "default": "./icons/tide-falling-duo.js"
+    },
+    "./tide-falling-duotone": {
+      "types": "./icons/tide-falling-duotone.d.ts",
+      "default": "./icons/tide-falling-duotone.js"
     },
     "./moonrise": {
       "types": "./icons/moonrise.d.ts",
@@ -16163,6 +16355,38 @@
     "./timeline-duotone": {
       "types": "./icons/timeline-duotone.d.ts",
       "default": "./icons/timeline-duotone.js"
+    },
+    "./filter-check": {
+      "types": "./icons/filter-check.d.ts",
+      "default": "./icons/filter-check.js"
+    },
+    "./filter-check-solid": {
+      "types": "./icons/filter-check-solid.d.ts",
+      "default": "./icons/filter-check-solid.js"
+    },
+    "./filter-check-duo": {
+      "types": "./icons/filter-check-duo.d.ts",
+      "default": "./icons/filter-check-duo.js"
+    },
+    "./filter-check-duotone": {
+      "types": "./icons/filter-check-duotone.d.ts",
+      "default": "./icons/filter-check-duotone.js"
+    },
+    "./table-dictionary": {
+      "types": "./icons/table-dictionary.d.ts",
+      "default": "./icons/table-dictionary.js"
+    },
+    "./table-dictionary-solid": {
+      "types": "./icons/table-dictionary-solid.d.ts",
+      "default": "./icons/table-dictionary-solid.js"
+    },
+    "./table-dictionary-duo": {
+      "types": "./icons/table-dictionary-duo.d.ts",
+      "default": "./icons/table-dictionary-duo.js"
+    },
+    "./table-dictionary-duotone": {
+      "types": "./icons/table-dictionary-duotone.d.ts",
+      "default": "./icons/table-dictionary-duotone.js"
     },
     "./list-filter-plus": {
       "types": "./icons/list-filter-plus.d.ts",
@@ -19427,6 +19651,38 @@
     "./columns-unbalanced-duotone": {
       "types": "./icons/columns-unbalanced-duotone.d.ts",
       "default": "./icons/columns-unbalanced-duotone.js"
+    },
+    "./decimal-increase": {
+      "types": "./icons/decimal-increase.d.ts",
+      "default": "./icons/decimal-increase.js"
+    },
+    "./decimal-increase-solid": {
+      "types": "./icons/decimal-increase-solid.d.ts",
+      "default": "./icons/decimal-increase-solid.js"
+    },
+    "./decimal-increase-duo": {
+      "types": "./icons/decimal-increase-duo.d.ts",
+      "default": "./icons/decimal-increase-duo.js"
+    },
+    "./decimal-increase-duotone": {
+      "types": "./icons/decimal-increase-duotone.d.ts",
+      "default": "./icons/decimal-increase-duotone.js"
+    },
+    "./decimal-decrease": {
+      "types": "./icons/decimal-decrease.d.ts",
+      "default": "./icons/decimal-decrease.js"
+    },
+    "./decimal-decrease-solid": {
+      "types": "./icons/decimal-decrease-solid.d.ts",
+      "default": "./icons/decimal-decrease-solid.js"
+    },
+    "./decimal-decrease-duo": {
+      "types": "./icons/decimal-decrease-duo.d.ts",
+      "default": "./icons/decimal-decrease-duo.js"
+    },
+    "./decimal-decrease-duotone": {
+      "types": "./icons/decimal-decrease-duotone.d.ts",
+      "default": "./icons/decimal-decrease-duotone.js"
     },
     "./type-on-path": {
       "types": "./icons/type-on-path.d.ts",
@@ -26740,6 +26996,38 @@
       "types": "./icons/intercom-duotone.d.ts",
       "default": "./icons/intercom-duotone.js"
     },
+    "./stairs-up": {
+      "types": "./icons/stairs-up.d.ts",
+      "default": "./icons/stairs-up.js"
+    },
+    "./stairs-up-solid": {
+      "types": "./icons/stairs-up-solid.d.ts",
+      "default": "./icons/stairs-up-solid.js"
+    },
+    "./stairs-up-duo": {
+      "types": "./icons/stairs-up-duo.d.ts",
+      "default": "./icons/stairs-up-duo.js"
+    },
+    "./stairs-up-duotone": {
+      "types": "./icons/stairs-up-duotone.d.ts",
+      "default": "./icons/stairs-up-duotone.js"
+    },
+    "./stairs-down": {
+      "types": "./icons/stairs-down.d.ts",
+      "default": "./icons/stairs-down.js"
+    },
+    "./stairs-down-solid": {
+      "types": "./icons/stairs-down-solid.d.ts",
+      "default": "./icons/stairs-down-solid.js"
+    },
+    "./stairs-down-duo": {
+      "types": "./icons/stairs-down-duo.d.ts",
+      "default": "./icons/stairs-down-duo.js"
+    },
+    "./stairs-down-duotone": {
+      "types": "./icons/stairs-down-duotone.d.ts",
+      "default": "./icons/stairs-down-duotone.js"
+    },
     "./house-alert": {
       "types": "./icons/house-alert.d.ts",
       "default": "./icons/house-alert.js"
@@ -28244,6 +28532,102 @@
       "types": "./icons/gate-buffer-tri-state-duotone.d.ts",
       "default": "./icons/gate-buffer-tri-state-duotone.js"
     },
+    "./circuit-breaker": {
+      "types": "./icons/circuit-breaker.d.ts",
+      "default": "./icons/circuit-breaker.js"
+    },
+    "./circuit-breaker-solid": {
+      "types": "./icons/circuit-breaker-solid.d.ts",
+      "default": "./icons/circuit-breaker-solid.js"
+    },
+    "./circuit-breaker-duo": {
+      "types": "./icons/circuit-breaker-duo.d.ts",
+      "default": "./icons/circuit-breaker-duo.js"
+    },
+    "./circuit-breaker-duotone": {
+      "types": "./icons/circuit-breaker-duotone.d.ts",
+      "default": "./icons/circuit-breaker-duotone.js"
+    },
+    "./circuit-fuse": {
+      "types": "./icons/circuit-fuse.d.ts",
+      "default": "./icons/circuit-fuse.js"
+    },
+    "./circuit-fuse-solid": {
+      "types": "./icons/circuit-fuse-solid.d.ts",
+      "default": "./icons/circuit-fuse-solid.js"
+    },
+    "./circuit-fuse-duo": {
+      "types": "./icons/circuit-fuse-duo.d.ts",
+      "default": "./icons/circuit-fuse-duo.js"
+    },
+    "./circuit-fuse-duotone": {
+      "types": "./icons/circuit-fuse-duotone.d.ts",
+      "default": "./icons/circuit-fuse-duotone.js"
+    },
+    "./circuit-relay": {
+      "types": "./icons/circuit-relay.d.ts",
+      "default": "./icons/circuit-relay.js"
+    },
+    "./circuit-relay-solid": {
+      "types": "./icons/circuit-relay-solid.d.ts",
+      "default": "./icons/circuit-relay-solid.js"
+    },
+    "./circuit-relay-duo": {
+      "types": "./icons/circuit-relay-duo.d.ts",
+      "default": "./icons/circuit-relay-duo.js"
+    },
+    "./circuit-relay-duotone": {
+      "types": "./icons/circuit-relay-duotone.d.ts",
+      "default": "./icons/circuit-relay-duotone.js"
+    },
+    "./circuit-led": {
+      "types": "./icons/circuit-led.d.ts",
+      "default": "./icons/circuit-led.js"
+    },
+    "./circuit-led-solid": {
+      "types": "./icons/circuit-led-solid.d.ts",
+      "default": "./icons/circuit-led-solid.js"
+    },
+    "./circuit-led-duo": {
+      "types": "./icons/circuit-led-duo.d.ts",
+      "default": "./icons/circuit-led-duo.js"
+    },
+    "./circuit-led-duotone": {
+      "types": "./icons/circuit-led-duotone.d.ts",
+      "default": "./icons/circuit-led-duotone.js"
+    },
+    "./circuit-junction": {
+      "types": "./icons/circuit-junction.d.ts",
+      "default": "./icons/circuit-junction.js"
+    },
+    "./circuit-junction-solid": {
+      "types": "./icons/circuit-junction-solid.d.ts",
+      "default": "./icons/circuit-junction-solid.js"
+    },
+    "./circuit-junction-duo": {
+      "types": "./icons/circuit-junction-duo.d.ts",
+      "default": "./icons/circuit-junction-duo.js"
+    },
+    "./circuit-junction-duotone": {
+      "types": "./icons/circuit-junction-duotone.d.ts",
+      "default": "./icons/circuit-junction-duotone.js"
+    },
+    "./circuit-wire-crossing": {
+      "types": "./icons/circuit-wire-crossing.d.ts",
+      "default": "./icons/circuit-wire-crossing.js"
+    },
+    "./circuit-wire-crossing-solid": {
+      "types": "./icons/circuit-wire-crossing-solid.d.ts",
+      "default": "./icons/circuit-wire-crossing-solid.js"
+    },
+    "./circuit-wire-crossing-duo": {
+      "types": "./icons/circuit-wire-crossing-duo.d.ts",
+      "default": "./icons/circuit-wire-crossing-duo.js"
+    },
+    "./circuit-wire-crossing-duotone": {
+      "types": "./icons/circuit-wire-crossing-duotone.d.ts",
+      "default": "./icons/circuit-wire-crossing-duotone.js"
+    },
     "./git-branch-check": {
       "types": "./icons/git-branch-check.d.ts",
       "default": "./icons/git-branch-check.js"
@@ -28403,6 +28787,22 @@
     "./code-playhead-duotone": {
       "types": "./icons/code-playhead-duotone.d.ts",
       "default": "./icons/code-playhead-duotone.js"
+    },
+    "./git-branch-off": {
+      "types": "./icons/git-branch-off.d.ts",
+      "default": "./icons/git-branch-off.js"
+    },
+    "./git-branch-off-solid": {
+      "types": "./icons/git-branch-off-solid.d.ts",
+      "default": "./icons/git-branch-off-solid.js"
+    },
+    "./git-branch-off-duo": {
+      "types": "./icons/git-branch-off-duo.d.ts",
+      "default": "./icons/git-branch-off-duo.js"
+    },
+    "./git-branch-off-duotone": {
+      "types": "./icons/git-branch-off-duotone.d.ts",
+      "default": "./icons/git-branch-off-duotone.js"
     },
     "./react": {
       "types": "./icons/react.d.ts",
